@@ -1,0 +1,1442 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlexLearn Moodle — Dashboard Siswa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:ital,wght@0,300;0,600;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+
+<style>
+/* ===== RESET & BASE ===== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg:           #0D1117;
+  --bg2:          #161B22;
+  --bg3:          #1C2430;
+  --border:       rgba(255,255,255,0.08);
+  --border2:      rgba(255,255,255,0.16);
+  --text:         #E6EDF3;
+  --muted:        #8B949E;
+  --accent-audio:   #F7B731;
+  --accent-visual:  #5E81F4;
+  --accent-reading: #43D9A3;
+  --accent-ebl:     #FF6B9D;
+  --radius:       14px;
+  --font:         'Plus Jakarta Sans', sans-serif;
+  --serif:        'Fraunces', serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+  display: flex;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  position: fixed;
+  left: 0; top: 0; bottom: 0;
+  width: 240px;
+  background: var(--bg2);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  z-index: 200;
+  padding: 24px 0;
+  transition: transform 0.3s;
+}
+
+.logo-area {
+  padding: 0 20px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  width: 38px; height: 38px;
+  background: linear-gradient(135deg, #5E81F4, #43D9A3);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 19px;
+  flex-shrink: 0;
+}
+
+.logo-text { font-size: 14px; font-weight: 700; line-height: 1.2; }
+.logo-text span {
+  display: block;
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.nav-section { padding: 16px 12px; flex: 1; overflow-y: auto; }
+
+.nav-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+  text-transform: uppercase;
+  padding: 0 8px;
+  margin-bottom: 8px;
+  margin-top: 4px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 2px;
+  user-select: none;
+}
+
+.nav-item:hover { background: var(--bg3); color: var(--text); }
+.nav-item.active { background: rgba(94,129,244,0.15); color: #5E81F4; }
+.nav-item i { font-size: 17px; width: 20px; flex-shrink: 0; }
+
+.nav-badge {
+  margin-left: auto;
+  background: var(--accent-ebl);
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 20px;
+}
+
+.user-area {
+  padding: 16px 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #F7B731, #FF6B9D);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  flex-shrink: 0;
+  color: #1a0a00;
+}
+
+.user-info { flex: 1; min-width: 0; }
+.user-name { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.user-role { font-size: 11px; color: var(--muted); }
+
+/* ===== MAIN ===== */
+.main {
+  margin-left: 240px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* ===== TOPBAR ===== */
+.topbar {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(13,17,23,0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 32px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.topbar-title { font-size: 15px; font-weight: 700; flex: 1; }
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 8px 14px;
+  width: 220px;
+  font-size: 13px;
+  color: var(--muted);
+  cursor: text;
+  transition: border 0.2s;
+  font-family: var(--font);
+}
+
+.search-bar:hover { border-color: var(--border2); }
+
+.icon-btn {
+  width: 36px; height: 36px;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  color: var(--muted);
+  font-size: 17px;
+  position: relative;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.icon-btn:hover { border-color: var(--border2); color: var(--text); }
+
+.notif-dot {
+  position: absolute; top: 7px; right: 8px;
+  width: 7px; height: 7px;
+  background: var(--accent-ebl);
+  border-radius: 50%;
+  border: 2px solid var(--bg);
+}
+
+/* ===== CONTENT ===== */
+.content { padding: 28px 32px 56px; flex: 1; }
+
+/* VIEW MANAGEMENT */
+.view { display: none; animation: fadeIn 0.25s ease; }
+.view.active { display: block; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== GREETING ===== */
+.greeting { margin-bottom: 28px; }
+.greeting-eyebrow { font-size: 12px; color: var(--muted); font-weight: 500; letter-spacing: 0.5px; margin-bottom: 4px; }
+.greeting-title {
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 6px;
+}
+.greeting-title em {
+  font-style: italic;
+  background: linear-gradient(90deg, #5E81F4, #43D9A3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.greeting-sub { font-size: 13.5px; color: var(--muted); }
+
+/* ===== STATS ROW ===== */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.stat-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.stat-card:hover { border-color: var(--border2); transform: translateY(-2px); }
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+.stat-card.s-audio::before   { background: var(--accent-audio); }
+.stat-card.s-visual::before  { background: var(--accent-visual); }
+.stat-card.s-reading::before { background: var(--accent-reading); }
+.stat-card.s-ebl::before     { background: var(--accent-ebl); }
+
+.stat-icon { font-size: 22px; margin-bottom: 12px; display: block; }
+.stat-number { font-size: 28px; font-weight: 800; line-height: 1; margin-bottom: 4px; }
+.stat-label { font-size: 12px; color: var(--muted); font-weight: 500; }
+
+/* ===== SECTION HEADERS ===== */
+.section-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.section-title { font-size: 15px; font-weight: 700; }
+.section-meta { font-size: 12px; color: var(--muted); }
+
+/* ===== MAIN GRID ===== */
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 20px;
+}
+
+/* ===== LEARNING STYLE SELECTOR ===== */
+.style-selector-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.style-locked-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: rgba(247,183,49,0.08);
+  border: 1px solid rgba(247,183,49,0.2);
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: #F7B731;
+  line-height: 1.55;
+}
+.style-locked-notice i { font-size: 16px; flex-shrink: 0; margin-top: 2px; }
+
+.style-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.style-option {
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 22px 16px;
+  cursor: pointer;
+  transition: all 0.25s;
+  text-align: center;
+  position: relative;
+  background: var(--bg3);
+  user-select: none;
+}
+
+.style-option:hover { transform: translateY(-2px); }
+
+.style-option.audio:hover,  .style-option.audio.selected  { border-color: var(--accent-audio);   background: rgba(247,183,49,0.06); }
+.style-option.visual:hover, .style-option.visual.selected { border-color: var(--accent-visual);  background: rgba(94,129,244,0.06); }
+.style-option.reading:hover,.style-option.reading.selected{ border-color: var(--accent-reading); background: rgba(67,217,163,0.06); }
+
+.style-option.locked { opacity: 0.28; cursor: not-allowed; pointer-events: none; }
+
+.style-check {
+  position: absolute; top: 10px; right: 10px;
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 700;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.style-option.selected .style-check { opacity: 1; }
+.audio   .style-check { background: var(--accent-audio);   color: #1a1200; }
+.visual  .style-check { background: var(--accent-visual);  color: white; }
+.reading .style-check { background: var(--accent-reading); color: #001a0f; }
+
+.style-emoji { font-size: 30px; margin-bottom: 10px; display: block; }
+.style-name  { font-size: 14px; font-weight: 700; margin-bottom: 5px; }
+.style-desc  { font-size: 11.5px; color: var(--muted); line-height: 1.45; }
+
+/* ===== COURSE CARDS ===== */
+.course-grid { display: flex; flex-direction: column; gap: 12px; }
+
+.course-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.course-card:hover { border-color: var(--border2); transform: translateX(4px); }
+
+.course-icon {
+  width: 48px; height: 48px;
+  border-radius: 13px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 23px;
+  flex-shrink: 0;
+}
+.ci-audio   { background: rgba(247,183,49,0.12); }
+.ci-visual  { background: rgba(94,129,244,0.12); }
+.ci-reading { background: rgba(67,217,163,0.12); }
+.ci-locked  { background: rgba(255,255,255,0.05); }
+
+.course-info { flex: 1; min-width: 0; }
+.course-name { font-size: 13.5px; font-weight: 600; margin-bottom: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.course-meta { font-size: 12px; color: var(--muted); }
+
+.course-progress-wrap { width: 80px; text-align: right; }
+.progress-bar { height: 4px; background: var(--bg3); border-radius: 10px; margin-top: 6px; overflow: hidden; }
+.progress-fill { height: 100%; border-radius: 10px; transition: width 0.7s cubic-bezier(.4,0,.2,1); }
+.pf-audio   { background: var(--accent-audio); }
+.pf-visual  { background: var(--accent-visual); }
+.pf-reading { background: var(--accent-reading); }
+
+.course-locked-tag { font-size: 11px; color: var(--muted); display: flex; align-items: center; gap: 4px; white-space: nowrap; }
+
+/* ===== RIGHT COLUMN ===== */
+.right-col { display: flex; flex-direction: column; gap: 16px; }
+
+.widget-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.widget-title {
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ===== EBL QUIZ WIDGET ===== */
+.ebl-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255,107,157,0.12);
+  border: 1px solid rgba(255,107,157,0.25);
+  color: var(--accent-ebl);
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.3px;
+  margin-bottom: 14px;
+}
+
+.ebl-quiz-item {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.ebl-quiz-item:last-child { border-bottom: none; padding-bottom: 0; }
+.ebl-quiz-item:hover { opacity: 0.75; }
+
+.ebl-quiz-name { font-size: 13px; font-weight: 600; margin-bottom: 5px; }
+.ebl-quiz-meta { font-size: 11.5px; color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+.ebl-status {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 11px; font-weight: 600;
+  padding: 2px 8px; border-radius: 20px;
+}
+.ebl-status.open { background: rgba(67,217,163,0.12); color: var(--accent-reading); }
+.ebl-status.done { background: rgba(255,255,255,0.05); color: var(--muted); }
+
+/* ===== GROUP STATUS ===== */
+.group-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.group-item:last-child { border-bottom: none; }
+
+.group-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.gd-audio   { background: var(--accent-audio); }
+.gd-visual  { background: var(--accent-visual); }
+.gd-reading { background: var(--accent-reading); }
+
+.group-name { flex: 1; font-size: 13px; font-weight: 500; }
+
+.group-state {
+  font-size: 11px; font-weight: 600;
+  padding: 2px 8px; border-radius: 20px;
+}
+.gs-joined { background: rgba(94,129,244,0.12); color: var(--accent-visual); }
+.gs-locked { background: rgba(255,255,255,0.05); color: var(--muted); }
+
+/* ===== DEADLINE ===== */
+.deadline-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.deadline-item:last-child { border-bottom: none; }
+
+.deadline-date {
+  flex-shrink: 0;
+  background: var(--bg3);
+  border-radius: 8px;
+  padding: 6px 10px;
+  text-align: center;
+  min-width: 46px;
+}
+.dd-month { font-size: 9px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+.dd-day { font-size: 20px; font-weight: 800; line-height: 1.1; }
+
+.deadline-info { flex: 1; }
+.deadline-name { font-size: 13px; font-weight: 500; margin-bottom: 2px; }
+.deadline-course { font-size: 11.5px; color: var(--muted); }
+
+/* ===== BUTTONS ===== */
+.btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+  font-family: var(--font);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn-ghost   { background: var(--bg3); color: var(--text); border: 1px solid var(--border); }
+.btn-ghost:hover { border-color: var(--border2); }
+.btn-primary { background: var(--accent-visual); color: white; }
+.btn-primary:hover { opacity: 0.88; transform: translateY(-1px); }
+.btn-success { background: var(--accent-reading); color: #001a0f; }
+.btn-success:hover { opacity: 0.88; }
+
+.back-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 13px; color: var(--muted);
+  cursor: pointer; margin-bottom: 20px;
+  transition: color 0.2s;
+  border: none; background: none;
+  font-family: var(--font);
+}
+.back-btn:hover { color: var(--text); }
+
+/* ===== TAGS ===== */
+.tag {
+  font-size: 11px; font-weight: 600;
+  padding: 4px 10px; border-radius: 20px;
+  letter-spacing: 0.2px;
+  display: inline-block;
+}
+.tag-audio   { background: rgba(247,183,49,0.12);   color: var(--accent-audio); }
+.tag-visual  { background: rgba(94,129,244,0.12);  color: var(--accent-visual); }
+.tag-reading { background: rgba(67,217,163,0.12);  color: var(--accent-reading); }
+.tag-ebl     { background: rgba(255,107,157,0.12); color: var(--accent-ebl); }
+
+/* ===== QUIZ VIEW ===== */
+.quiz-header {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  margin-bottom: 20px;
+}
+
+.quiz-topic {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.quiz-meta-row {
+  display: flex; gap: 20px;
+  font-size: 13px; color: var(--muted);
+  align-items: center; flex-wrap: wrap;
+}
+.quiz-meta-row i { font-size: 15px; vertical-align: -2px; margin-right: 3px; }
+
+.quiz-body {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  margin-bottom: 16px;
+}
+
+.question-num {
+  font-size: 11px; font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase; letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.question-text {
+  font-size: 16px; font-weight: 500;
+  line-height: 1.65; margin-bottom: 22px;
+}
+
+.answer-option {
+  display: flex; align-items: center; gap: 12px;
+  padding: 13px 16px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 9px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.answer-option:hover  { border-color: var(--border2); background: var(--bg3); }
+.answer-option.chosen { border-color: var(--accent-visual); background: rgba(94,129,244,0.08); }
+.answer-option.correct{ border-color: var(--accent-reading); background: rgba(67,217,163,0.08); }
+.answer-option.wrong  { border-color: #E24B4A; background: rgba(226,75,74,0.08); }
+
+.option-letter {
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--bg3);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 700;
+  flex-shrink: 0; transition: all 0.2s;
+}
+.chosen  .option-letter { background: var(--accent-visual); color: white; }
+.correct .option-letter { background: var(--accent-reading); color: #001a0f; }
+.wrong   .option-letter { background: #E24B4A; color: white; }
+
+.progress-wrap {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 12.5px; color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.progress-track {
+  flex: 1; height: 5px;
+  background: var(--bg2);
+  border-radius: 10px; overflow: hidden;
+}
+
+.progress-fill-ebl {
+  height: 100%;
+  background: var(--accent-ebl);
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+/* ===== DISCUSSION BOX ===== */
+.discussion-box {
+  background: rgba(67,217,163,0.06);
+  border: 1px solid rgba(67,217,163,0.2);
+  border-radius: 10px;
+  padding: 18px;
+  margin-top: 18px;
+  display: none;
+  animation: fadeIn 0.3s ease;
+}
+.discussion-box.visible { display: block; }
+
+.discussion-title {
+  font-size: 12px; font-weight: 700;
+  color: var(--accent-reading);
+  text-transform: uppercase; letter-spacing: 0.8px;
+  margin-bottom: 9px;
+  display: flex; align-items: center; gap: 6px;
+}
+
+.discussion-text {
+  font-size: 13.5px; line-height: 1.7;
+  color: #b0f0d8;
+}
+
+.quiz-actions {
+  display: flex; gap: 10px;
+  justify-content: flex-end;
+}
+
+/* ===== COURSE DETAIL ===== */
+.course-hero {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  margin-bottom: 12px;
+  display: flex; gap: 20px;
+  align-items: flex-start;
+}
+.course-hero-icon {
+  width: 66px; height: 66px; border-radius: 16px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 34px; flex-shrink: 0;
+}
+.course-hero-name {
+  font-family: var(--serif);
+  font-size: 22px; font-weight: 600;
+  margin-bottom: 6px;
+}
+.course-hero-desc { font-size: 13.5px; color: var(--muted); line-height: 1.6; margin-bottom: 14px; }
+.course-tags { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.module-list { display: flex; flex-direction: column; gap: 10px; }
+.module-item {
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px 20px;
+  display: flex; align-items: center; gap: 14px;
+  cursor: pointer; transition: all 0.2s;
+}
+.module-item:hover { border-color: var(--border2); }
+.module-num {
+  width: 32px; height: 32px;
+  background: var(--bg3); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 700; flex-shrink: 0;
+}
+.module-info { flex: 1; }
+.module-name { font-size: 13.5px; font-weight: 600; margin-bottom: 2px; }
+.module-meta { font-size: 12px; color: var(--muted); }
+.module-status {
+  font-size: 12px; font-weight: 600;
+  padding: 4px 10px; border-radius: 20px; white-space: nowrap;
+}
+.ms-done   { background: rgba(67,217,163,0.1);  color: var(--accent-reading); }
+.ms-active { background: rgba(94,129,244,0.1);  color: var(--accent-visual); }
+.ms-locked { background: var(--bg3); color: var(--muted); }
+
+/* ===== PULSE ANIMATION ===== */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.55; }
+}
+.pulse { animation: pulse 2s ease-in-out infinite; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1100px) {
+  .main-grid { grid-template-columns: 1fr; }
+  .right-col { flex-direction: row; flex-wrap: wrap; }
+  .right-col .widget-card { flex: 1; min-width: 280px; }
+}
+
+@media (max-width: 768px) {
+  .sidebar { transform: translateX(-100%); }
+  .sidebar.open { transform: translateX(0); }
+  .main { margin-left: 0; }
+  .content { padding: 20px 16px 48px; }
+  .topbar { padding: 12px 16px; }
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+  .style-options { grid-template-columns: 1fr; }
+  .quiz-header { padding: 18px; }
+  .quiz-body { padding: 18px; }
+  .course-hero { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== SIDEBAR ==================== -->
+<nav class="sidebar" id="sidebar">
+  <div class="logo-area">
+    <div class="logo-badge">
+      <div class="logo-icon">📚</div>
+      <div class="logo-text">
+        FlexLearn
+        <span>Moodle Platform</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Menu Utama</div>
+    <div class="nav-item active" onclick="showView('dashboard')">
+      <i class="ti ti-layout-dashboard"></i> Dashboard
+    </div>
+    <div class="nav-item" onclick="showView('courses')">
+      <i class="ti ti-book"></i> Mata Pelajaran
+    </div>
+    <div class="nav-item" onclick="showView('quiz')">
+      <i class="ti ti-help-circle"></i> Kuis EBL
+      <span class="nav-badge" id="ebl-count">3</span>
+    </div>
+    <div class="nav-item">
+      <i class="ti ti-users"></i> Grup Belajar
+    </div>
+    <div class="nav-item">
+      <i class="ti ti-calendar"></i> Jadwal
+    </div>
+
+    <div class="nav-label" style="margin-top:16px;">Lainnya</div>
+    <div class="nav-item">
+      <i class="ti ti-chart-bar"></i> Progres Saya
+    </div>
+    <div class="nav-item">
+      <i class="ti ti-settings"></i> Pengaturan
+    </div>
+  </div>
+
+  <div class="user-area">
+    <div class="avatar">AR</div>
+    <div class="user-info">
+      <div class="user-name">Aisyah Rahmadani</div>
+      <div class="user-role">Siswa Kelas XI IPA</div>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== MAIN ==================== -->
+<div class="main">
+
+  <!-- TOPBAR -->
+  <header class="topbar">
+    <div class="topbar-title">Moodle Flexible Learning</div>
+    <div class="search-bar">
+      <i class="ti ti-search"></i>
+      Cari materi, kuis...
+    </div>
+    <div class="icon-btn" title="Notifikasi">
+      <i class="ti ti-bell"></i>
+      <span class="notif-dot"></span>
+    </div>
+    <div class="icon-btn" title="Profil">
+      <i class="ti ti-user"></i>
+    </div>
+  </header>
+
+  <!-- CONTENT AREA -->
+  <main class="content">
+
+    <!-- ======================================
+         VIEW: DASHBOARD
+    ======================================= -->
+    <div class="view active" id="view-dashboard">
+
+      <!-- Greeting -->
+      <div class="greeting">
+        <div class="greeting-eyebrow" id="today-date">Memuat tanggal...</div>
+        <div class="greeting-title">Selamat datang kembali, <em>Aisyah</em> 👋</div>
+        <div class="greeting-sub">Lanjutkan perjalanan belajarmu hari ini. Pilih gaya belajarmu dan buka materi.</div>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-row">
+        <div class="stat-card s-audio">
+          <i class="ti ti-headphones stat-icon" style="color:var(--accent-audio)"></i>
+          <div class="stat-number" style="color:var(--accent-audio)">4</div>
+          <div class="stat-label">Modul Audio</div>
+        </div>
+        <div class="stat-card s-visual">
+          <i class="ti ti-eye stat-icon" style="color:var(--accent-visual)"></i>
+          <div class="stat-number" style="color:var(--accent-visual)">6</div>
+          <div class="stat-label">Modul Visual</div>
+        </div>
+        <div class="stat-card s-reading">
+          <i class="ti ti-book-2 stat-icon" style="color:var(--accent-reading)"></i>
+          <div class="stat-number" style="color:var(--accent-reading)">5</div>
+          <div class="stat-label">Modul Reading</div>
+        </div>
+        <div class="stat-card s-ebl">
+          <i class="ti ti-brain stat-icon" style="color:var(--accent-ebl)"></i>
+          <div class="stat-number" style="color:var(--accent-ebl)">3</div>
+          <div class="stat-label">Kuis EBL Aktif</div>
+        </div>
+      </div>
+
+      <!-- Main Grid -->
+      <div class="main-grid">
+
+        <!-- LEFT: Style Selector + Courses -->
+        <div>
+
+          <!-- Style Selector -->
+          <div class="style-selector-card">
+            <div class="section-head">
+              <div class="section-title">🎯 Pilih Gaya Belajarmu</div>
+              <div class="section-meta" id="style-status-text" style="transition:color 0.3s">Belum dipilih</div>
+            </div>
+
+            <div class="style-locked-notice">
+              <i class="ti ti-info-circle"></i>
+              <div>
+                Pilih <strong>satu</strong> gaya belajar, lalu bergabung ke grup-nya.
+                Setelah bergabung, modul dan kuis EBL akan terbuka otomatis.
+                Dua gaya lainnya akan tersembunyi.
+              </div>
+            </div>
+
+            <div class="style-options">
+              <div class="style-option audio" id="opt-audio" onclick="selectStyle('audio')">
+                <div class="style-check">✓</div>
+                <span class="style-emoji">🎧</span>
+                <div class="style-name" style="color:var(--accent-audio)">Audio</div>
+                <div class="style-desc">Belajar lewat podcast, narasi, dan diskusi suara</div>
+              </div>
+              <div class="style-option visual" id="opt-visual" onclick="selectStyle('visual')">
+                <div class="style-check">✓</div>
+                <span class="style-emoji">👁️</span>
+                <div class="style-name" style="color:var(--accent-visual)">Visual</div>
+                <div class="style-desc">Grafik, video, infografis, dan diagram menarik</div>
+              </div>
+              <div class="style-option reading" id="opt-reading" onclick="selectStyle('reading')">
+                <div class="style-check">✓</div>
+                <span class="style-emoji">📖</span>
+                <div class="style-name" style="color:var(--accent-reading)">Reading</div>
+                <div class="style-desc">Teks mendalam, artikel, dan ringkasan terstruktur</div>
+              </div>
+            </div>
+
+            <button class="btn btn-primary" id="join-group-btn"
+              style="display:none;margin-top:18px;width:100%;justify-content:center;"
+              onclick="joinGroup()">
+              <i class="ti ti-user-plus"></i> Bergabung ke Grup Belajar
+            </button>
+          </div>
+
+          <!-- Courses -->
+          <div>
+            <div class="section-head">
+              <div class="section-title">📚 Mata Pelajaran</div>
+              <div class="section-meta" id="course-mode-label" style="transition:color 0.3s">Pilih gaya belajar dulu</div>
+            </div>
+            <div class="course-grid" id="course-list">
+              <div class="course-card">
+                <div class="course-icon ci-locked">🔒</div>
+                <div class="course-info">
+                  <div class="course-name" style="color:var(--muted)">Biologi — Sistem Ekosistem</div>
+                  <div class="course-meta">Bergabung ke grup untuk membuka</div>
+                </div>
+                <div class="course-locked-tag"><i class="ti ti-lock"></i> Terkunci</div>
+              </div>
+              <div class="course-card">
+                <div class="course-icon ci-locked">🔒</div>
+                <div class="course-info">
+                  <div class="course-name" style="color:var(--muted)">Kimia — Ikatan Kovalen</div>
+                  <div class="course-meta">Bergabung ke grup untuk membuka</div>
+                </div>
+                <div class="course-locked-tag"><i class="ti ti-lock"></i> Terkunci</div>
+              </div>
+              <div class="course-card">
+                <div class="course-icon ci-locked">🔒</div>
+                <div class="course-info">
+                  <div class="course-name" style="color:var(--muted)">Fisika — Gelombang & Bunyi</div>
+                  <div class="course-meta">Bergabung ke grup untuk membuka</div>
+                </div>
+                <div class="course-locked-tag"><i class="ti ti-lock"></i> Terkunci</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Group status, EBL, Deadlines -->
+        <div class="right-col">
+
+          <!-- Group Status -->
+          <div class="widget-card">
+            <div class="widget-title">Grup Belajar</div>
+            <div id="group-list">
+              <div class="group-item" id="grp-audio">
+                <div class="group-dot gd-audio"></div>
+                <div class="group-name">Grup Audio Learners</div>
+                <div class="group-state gs-locked" id="grp-audio-state">Terkunci</div>
+              </div>
+              <div class="group-item" id="grp-visual">
+                <div class="group-dot gd-visual"></div>
+                <div class="group-name">Grup Visual Learners</div>
+                <div class="group-state gs-locked" id="grp-visual-state">Terkunci</div>
+              </div>
+              <div class="group-item" id="grp-reading">
+                <div class="group-dot gd-reading"></div>
+                <div class="group-name">Grup Reading Learners</div>
+                <div class="group-state gs-locked" id="grp-reading-state">Terkunci</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- EBL Quiz -->
+          <div class="widget-card">
+            <div class="widget-title">Kuis EBL</div>
+            <div class="ebl-badge pulse" id="ebl-badge"><i class="ti ti-lock"></i> Terkunci</div>
+            <div id="ebl-locked-msg" style="font-size:13px;color:var(--muted);line-height:1.6;">
+              Kuis EBL akan muncul otomatis setelah kamu bergabung ke grup gaya belajarmu.
+            </div>
+            <div id="ebl-quiz-list" style="display:none;">
+              <div class="ebl-quiz-item" onclick="showView('quiz')">
+                <div class="ebl-quiz-name">Sistem Ekosistem — Siklus Energi</div>
+                <div class="ebl-quiz-meta">
+                  <span>10 soal</span>·<span>30 mnt</span>
+                  <span class="ebl-status open"><i class="ti ti-circle-check"></i> Buka</span>
+                </div>
+              </div>
+              <div class="ebl-quiz-item" onclick="showView('quiz')">
+                <div class="ebl-quiz-name">Ikatan Kimia — Kovalen Polar</div>
+                <div class="ebl-quiz-meta">
+                  <span>8 soal</span>·<span>25 mnt</span>
+                  <span class="ebl-status open"><i class="ti ti-circle-check"></i> Buka</span>
+                </div>
+              </div>
+              <div class="ebl-quiz-item">
+                <div class="ebl-quiz-name">Gelombang — Frekuensi &amp; Amplitudo</div>
+                <div class="ebl-quiz-meta">
+                  <span>12 soal</span>·<span>40 mnt</span>
+                  <span class="ebl-status done"><i class="ti ti-check"></i> Selesai</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Upcoming Deadlines -->
+          <div class="widget-card">
+            <div class="widget-title">Tenggat Waktu</div>
+            <div class="deadline-item">
+              <div class="deadline-date">
+                <div class="dd-month">Mei</div>
+                <div class="dd-day">17</div>
+              </div>
+              <div class="deadline-info">
+                <div class="deadline-name">Kuis EBL Ekosistem</div>
+                <div class="deadline-course">Biologi</div>
+              </div>
+            </div>
+            <div class="deadline-item">
+              <div class="deadline-date">
+                <div class="dd-month">Mei</div>
+                <div class="dd-day">20</div>
+              </div>
+              <div class="deadline-info">
+                <div class="deadline-name">Tugas Ikatan Kovalen</div>
+                <div class="deadline-course">Kimia</div>
+              </div>
+            </div>
+            <div class="deadline-item">
+              <div class="deadline-date">
+                <div class="dd-month">Mei</div>
+                <div class="dd-day">24</div>
+              </div>
+              <div class="deadline-info">
+                <div class="deadline-name">Presentasi Gelombang</div>
+                <div class="deadline-course">Fisika</div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /.right-col -->
+      </div><!-- /.main-grid -->
+    </div><!-- /#view-dashboard -->
+
+
+    <!-- ======================================
+         VIEW: COURSES
+    ======================================= -->
+    <div class="view" id="view-courses">
+      <button class="back-btn" onclick="showView('dashboard')">
+        <i class="ti ti-arrow-left"></i> Kembali ke Dashboard
+      </button>
+
+      <div style="margin-bottom:24px;">
+        <div class="greeting-title" style="font-size:22px;font-family:var(--serif);margin-bottom:4px;">📚 Mata Pelajaran</div>
+        <div class="greeting-sub" id="courses-subtitle">Pilih gaya belajar dan bergabung ke grup terlebih dahulu.</div>
+      </div>
+
+      <div id="course-detail-list">
+        <!-- Locked state (default) -->
+        <div class="course-hero" id="hero-bio">
+          <div class="course-hero-icon ci-locked">🔒</div>
+          <div>
+            <div class="course-hero-name">Biologi — Sistem Ekosistem</div>
+            <div class="course-hero-desc">Mempelajari hubungan antar makhluk hidup dan lingkungannya, rantai makanan, siklus materi, dan aliran energi dalam ekosistem.</div>
+            <div class="course-tags">
+              <span class="tag" style="background:rgba(255,255,255,0.05);color:var(--muted)"><i class="ti ti-lock"></i> Bergabung ke grup untuk membuka</span>
+            </div>
+          </div>
+        </div>
+        <div class="course-hero" id="hero-kim">
+          <div class="course-hero-icon ci-locked">🔒</div>
+          <div>
+            <div class="course-hero-name">Kimia — Ikatan Kovalen</div>
+            <div class="course-hero-desc">Memahami ikatan kimia kovalen polar dan nonpolar, bentuk molekul, dan sifat-sifat senyawa kovalen dalam kehidupan sehari-hari.</div>
+            <div class="course-tags">
+              <span class="tag" style="background:rgba(255,255,255,0.05);color:var(--muted)"><i class="ti ti-lock"></i> Bergabung ke grup untuk membuka</span>
+            </div>
+          </div>
+        </div>
+        <div class="course-hero" id="hero-fis">
+          <div class="course-hero-icon ci-locked">🔒</div>
+          <div>
+            <div class="course-hero-name">Fisika — Gelombang &amp; Bunyi</div>
+            <div class="course-hero-desc">Mendalami sifat gelombang mekanik, gelombang bunyi, frekuensi, amplitudo, resonansi, dan penerapannya dalam teknologi sehari-hari.</div>
+            <div class="course-tags">
+              <span class="tag" style="background:rgba(255,255,255,0.05);color:var(--muted)"><i class="ti ti-lock"></i> Bergabung ke grup untuk membuka</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Module list (unlocked after join) -->
+      <div id="module-section" style="display:none;margin-top:24px;">
+        <div class="section-head">
+          <div class="section-title">📋 Modul Biologi — Sistem Ekosistem</div>
+        </div>
+        <div class="module-list">
+          <div class="module-item">
+            <div class="module-num">1</div>
+            <div class="module-info">
+              <div class="module-name">Pengantar Ekosistem &amp; Komponen Biotik</div>
+              <div class="module-meta">Modul 1 · 45 menit</div>
+            </div>
+            <div class="module-status ms-done"><i class="ti ti-check"></i> Selesai</div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">2</div>
+            <div class="module-info">
+              <div class="module-name">Rantai Makanan &amp; Jaring-Jaring Ekologi</div>
+              <div class="module-meta">Modul 2 · 50 menit</div>
+            </div>
+            <div class="module-status ms-active"><i class="ti ti-player-play"></i> Aktif</div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">3</div>
+            <div class="module-info">
+              <div class="module-name">Siklus Materi: Karbon, Nitrogen, Air</div>
+              <div class="module-meta">Modul 3 · 60 menit</div>
+            </div>
+            <div class="module-status ms-locked"><i class="ti ti-lock"></i> Terkunci</div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">4</div>
+            <div class="module-info">
+              <div class="module-name">Aliran Energi &amp; Piramida Ekologi</div>
+              <div class="module-meta">Modul 4 · 55 menit</div>
+            </div>
+            <div class="module-status ms-locked"><i class="ti ti-lock"></i> Terkunci</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ======================================
+         VIEW: QUIZ (EBL)
+    ======================================= -->
+    <div class="view" id="view-quiz">
+      <button class="back-btn" onclick="showView('dashboard')">
+        <i class="ti ti-arrow-left"></i> Kembali ke Dashboard
+      </button>
+
+      <div class="quiz-header">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
+          <span class="tag tag-ebl">Kuis EBL</span>
+          <span id="quiz-style-tag" class="tag" style="background:rgba(255,255,255,0.05);color:var(--muted)">—</span>
+        </div>
+        <div class="quiz-topic">Sistem Ekosistem — Siklus Energi</div>
+        <div class="quiz-meta-row">
+          <span><i class="ti ti-help-circle"></i> 10 Soal</span>
+          <span><i class="ti ti-clock"></i> 30 Menit</span>
+          <span><i class="ti ti-users"></i> Grup Belajar</span>
+          <span><i class="ti ti-brain"></i> Enquiry-Based Learning</span>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <span id="q-counter">Pertanyaan 1 dari 10</span>
+        <div class="progress-track">
+          <div class="progress-fill-ebl" id="q-progress" style="width:10%"></div>
+        </div>
+        <span id="q-pct">10%</span>
+      </div>
+
+      <div class="quiz-body">
+        <div class="question-num" id="q-num">Pertanyaan 1</div>
+        <div class="question-text" id="q-text">
+          Dalam sebuah ekosistem padang rumput, apabila populasi serangga pemakan rumput meningkat drastis,
+          apa dampak langsung yang paling mungkin terjadi terhadap populasi tanaman?
+        </div>
+
+        <div id="answer-options">
+          <div class="answer-option" onclick="selectAnswer(this, false, 'A')">
+            <div class="option-letter">A</div>
+            Populasi tanaman meningkat karena mendapat lebih banyak CO₂ dari respirasi serangga
+          </div>
+          <div class="answer-option" onclick="selectAnswer(this, false, 'B')">
+            <div class="option-letter">B</div>
+            Populasi tanaman tidak terpengaruh karena serangga berukuran kecil
+          </div>
+          <div class="answer-option" data-correct="true" onclick="selectAnswer(this, true, 'C')">
+            <div class="option-letter">C</div>
+            Populasi tanaman menurun karena tekanan herbivori meningkat
+          </div>
+          <div class="answer-option" onclick="selectAnswer(this, false, 'D')">
+            <div class="option-letter">D</div>
+            Populasi tanaman meningkat karena serangga menyuburkan tanah
+          </div>
+        </div>
+
+        <div class="discussion-box" id="discussion-box">
+          <div class="discussion-title"><i class="ti ti-bulb"></i> Pembahasan Jawaban</div>
+          <div class="discussion-text" id="discussion-text">
+            Jawaban <strong>C</strong> benar. Dalam rantai makanan, serangga pemakan rumput (herbivora primer)
+            bergantung langsung pada tanaman sebagai sumber energi. Ketika populasi herbivora meningkat drastis,
+            tekanan pemangsaan pada tanaman pun meningkat — lebih banyak tanaman dimakan daripada yang bisa
+            tumbuh kembali. Ini disebut <em>herbivory pressure</em> (tekanan herbivori).
+            <br><br>
+            Konsep ini merupakan bagian dari regulasi <em>top-down</em> dan <em>bottom-up</em> dalam ekosistem,
+            yang menjadi inti dari Enquiry-Based Learning (EBL): siswa diajak memahami sebab-akibat dalam
+            sistem ekologi melalui investigasi aktif.
+          </div>
+        </div>
+      </div>
+
+      <div class="quiz-actions">
+        <button class="btn btn-ghost" onclick="showView('dashboard')">
+          <i class="ti ti-x"></i> Keluar Kuis
+        </button>
+        <button class="btn btn-primary" id="submit-btn" onclick="submitAnswer()">
+          <i class="ti ti-send"></i> Submit Jawaban
+        </button>
+      </div>
+    </div>
+
+  </main>
+</div><!-- /.main -->
+
+<!-- ==================== JAVASCRIPT ==================== -->
+<script>
+// ---- STATE ----
+let selectedStyle = null;
+let groupJoined   = false;
+let chosenEl      = null;
+let chosenCorrect = false;
+let submitted     = false;
+
+// ---- DATE ----
+const days   = ['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'];
+const months = ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+const now    = new Date();
+document.getElementById('today-date').textContent =
+  days[now.getDay()] + ', ' + now.getDate() + ' ' + months[now.getMonth()] + ' ' + now.getFullYear();
+
+// ---- VIEW NAVIGATION ----
+function showView(v) {
+  document.querySelectorAll('.view').forEach(el => el.classList.remove('active'));
+  document.getElementById('view-' + v).classList.add('active');
+  document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('active'));
+  const navMap = { dashboard: 0, courses: 1, quiz: 2 };
+  const navItems = document.querySelectorAll('.nav-item');
+  if (navMap[v] !== undefined) navItems[navMap[v]].classList.add('active');
+}
+
+// ---- LEARNING STYLE SELECTION ----
+const STYLE_CONFIG = {
+  audio: {
+    color: 'var(--accent-audio)',
+    icon:  '🎧',
+    ci:    'ci-audio',
+    tag:   'tag-audio',
+    pf:    'pf-audio',
+    label: 'Mode Audio',
+  },
+  visual: {
+    color: 'var(--accent-visual)',
+    icon:  '👁️',
+    ci:    'ci-visual',
+    tag:   'tag-visual',
+    pf:    'pf-visual',
+    label: 'Mode Visual',
+  },
+  reading: {
+    color: 'var(--accent-reading)',
+    icon:  '📖',
+    ci:    'ci-reading',
+    tag:   'tag-reading',
+    pf:    'pf-reading',
+    label: 'Mode Reading',
+  }
+};
+
+function selectStyle(style) {
+  if (groupJoined) return;
+  selectedStyle = style;
+
+  ['audio','visual','reading'].forEach(s => {
+    const el = document.getElementById('opt-' + s);
+    el.classList.remove('selected','locked');
+    if (s !== style) el.classList.add('locked');
+    else             el.classList.add('selected');
+  });
+
+  const cfg = STYLE_CONFIG[style];
+  const statusEl = document.getElementById('style-status-text');
+  statusEl.textContent = '✓ Dipilih: ' + cfg.label;
+  statusEl.style.color = cfg.color;
+
+  document.getElementById('join-group-btn').style.display = 'flex';
+}
+
+// ---- JOIN GROUP ----
+function joinGroup() {
+  if (!selectedStyle) return;
+  groupJoined = true;
+
+  document.getElementById('join-group-btn').style.display = 'none';
+
+  const stateId = 'grp-' + selectedStyle + '-state';
+  const stateEl = document.getElementById(stateId);
+  stateEl.textContent = 'Bergabung ✓';
+  stateEl.className   = 'group-state gs-joined';
+
+  unlockContent();
+}
+
+// ---- UNLOCK CONTENT ----
+function unlockContent() {
+  const cfg = STYLE_CONFIG[selectedStyle];
+
+  // Course mode label
+  const modeEl = document.getElementById('course-mode-label');
+  modeEl.textContent  = '🔓 ' + cfg.label;
+  modeEl.style.color  = cfg.color;
+
+  // Courses
+  const courses = [
+    { name:'Biologi — Sistem Ekosistem',  meta:'4 Modul · 2 Kuis EBL', progress: 65 },
+    { name:'Kimia — Ikatan Kovalen',       meta:'3 Modul · 1 Kuis EBL', progress: 40 },
+    { name:'Fisika — Gelombang & Bunyi',   meta:'5 Modul · 2 Kuis EBL', progress: 20 },
+  ];
+
+  const list = document.getElementById('course-list');
+  list.innerHTML = '';
+  courses.forEach(c => {
+    list.innerHTML += `
+      <div class="course-card" onclick="showView('courses')">
+        <div class="course-icon ${cfg.ci}">${cfg.icon}</div>
+        <div class="course-info">
+          <div class="course-name">${c.name}</div>
+          <div class="course-meta">${c.meta}</div>
+        </div>
+        <div class="course-progress-wrap">
+          <div style="font-size:13px;font-weight:700;color:${cfg.color}">${c.progress}%</div>
+          <div class="progress-bar">
+            <div class="progress-fill ${cfg.pf}" style="width:${c.progress}%"></div>
+          </div>
+        </div>
+      </div>`;
+  });
+
+  // EBL Badge
+  const badge = document.getElementById('ebl-badge');
+  badge.innerHTML = '<i class="ti ti-circle-check"></i> Aktif';
+  badge.classList.remove('pulse');
+  badge.style.background   = 'rgba(67,217,163,0.12)';
+  badge.style.borderColor  = 'rgba(67,217,163,0.25)';
+  badge.style.color        = 'var(--accent-reading)';
+
+  document.getElementById('ebl-locked-msg').style.display  = 'none';
+  document.getElementById('ebl-quiz-list').style.display    = 'block';
+
+  // Quiz style tag
+  const qtag = document.getElementById('quiz-style-tag');
+  qtag.textContent = cfg.label;
+  qtag.className   = 'tag ' + cfg.tag;
+
+  // Courses view subtitle
+  document.getElementById('courses-subtitle').textContent =
+    'Akses materi ' + cfg.label + ' kamu. Selesaikan modul secara urut.';
+
+  // Unlock course heroes
+  ['bio','kim','fis'].forEach((id, i) => {
+    const h   = document.getElementById('hero-' + id);
+    const ico = h.querySelector('.course-hero-icon');
+    const tg  = h.querySelector('.course-tags');
+    ico.className = 'course-hero-icon ' + cfg.ci;
+    ico.textContent = cfg.icon;
+    tg.innerHTML    = `<span class="tag ${cfg.tag}">${cfg.label}</span><span class="tag tag-ebl">Kuis EBL</span>`;
+  });
+
+  document.getElementById('module-section').style.display = 'block';
+
+  // Update module active styles
+  document.querySelectorAll('.ms-active i').forEach(i => {
+    i.className = 'ti ti-player-play';
+  });
+}
+
+// ---- QUIZ LOGIC ----
+function selectAnswer(el, correct) {
+  if (submitted) return;
+  document.querySelectorAll('.answer-option').forEach(a => a.classList.remove('chosen'));
+  el.classList.add('chosen');
+  chosenEl      = el;
+  chosenCorrect = correct;
+}
+
+function submitAnswer() {
+  if (!chosenEl || submitted) return;
+  submitted = true;
+
+  // Mark chosen
+  chosenEl.classList.remove('chosen');
+  chosenEl.classList.add(chosenCorrect ? 'correct' : 'wrong');
+
+  // Always mark correct answer
+  document.querySelectorAll('.answer-option[data-correct="true"]')
+    .forEach(el => el.classList.add('correct'));
+
+  // Show discussion
+  document.getElementById('discussion-box').classList.add('visible');
+
+  // Update button
+  const btn = document.getElementById('submit-btn');
+  btn.innerHTML   = '<i class="ti ti-arrow-right"></i> Soal Berikutnya';
+  btn.className   = 'btn btn-success';
+  btn.onclick     = nextQuestion;
+}
+
+function nextQuestion() {
+  // Reset state
+  submitted     = false;
+  chosenEl      = null;
+  chosenCorrect = false;
+
+  // Reset UI
+  document.querySelectorAll('.answer-option').forEach(a =>
+    a.classList.remove('chosen','correct','wrong'));
+  document.getElementById('discussion-box').classList.remove('visible');
+
+  const btn     = document.getElementById('submit-btn');
+  btn.innerHTML = '<i class="ti ti-send"></i> Submit Jawaban';
+  btn.className = 'btn btn-primary';
+  btn.onclick   = submitAnswer;
+
+  // Fake advance progress (demo)
+  const counter = document.getElementById('q-counter');
+  const pct     = document.getElementById('q-pct');
+  const bar     = document.getElementById('q-progress');
+  const text    = counter.textContent.match(/(\d+) dari (\d+)/);
+  if (text) {
+    let cur = parseInt(text[1]);
+    const max = parseInt(text[2]);
+    cur = Math.min(cur + 1, max);
+    const p = Math.round((cur / max) * 100);
+    counter.textContent = 'Pertanyaan ' + cur + ' dari ' + max;
+    pct.textContent     = p + '%';
+    bar.style.width     = p + '%';
+    document.getElementById('q-num').textContent = 'Pertanyaan ' + cur;
+  }
+}
+</script>
+
+</body>
+</html>

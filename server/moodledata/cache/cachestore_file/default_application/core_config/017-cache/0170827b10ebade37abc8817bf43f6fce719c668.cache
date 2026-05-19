@@ -1,0 +1,207 @@
+a:9:{s:15:"backgroundimage";s:0:"";s:10:"brandcolor";s:0:"";s:20:"loginbackgroundimage";s:0:"";s:6:"preset";s:12:"default.scss";s:11:"presetfiles";s:0:"";s:4:"scss";s:4975:"/* ===== FLEXLEARN THEME ===== */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --accent-audio:   #F7B731;
+  --accent-visual:  #5E81F4;
+  --accent-reading: #43D9A3;
+  --accent-ebl:     #FF6B9D;
+  --bg:    #0D1117;
+  --bg2:   #161B22;
+  --bg3:   #1C2430;
+  --border: rgba(255,255,255,0.08);
+  --text:  #E6EDF3;
+  --muted: #8B949E;
+}
+
+/* FONT */
+body, * {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+}
+
+/* BACKGROUND */
+body, #page, #page-wrapper {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+/* NAVBAR */
+.navbar {
+  background: var(--bg2) !important;
+  border-bottom: 1px solid var(--border) !important;
+  padding: 10px 24px !important;
+  box-shadow: none !important;
+}
+
+.navbar .nav-link,
+.navbar-brand,
+.navbar .usermenu {
+  color: var(--text) !important;
+}
+
+.navbar .nav-link:hover {
+  color: var(--accent-visual) !important;
+}
+
+/* PAGE HEADER */
+#page-header, .page-header-headings {
+  background: transparent !important;
+}
+
+#page-header h1 {
+  color: var(--text) !important;
+  font-size: 24px !important;
+  font-weight: 700 !important;
+}
+
+/* CARDS */
+.card, .block, .dashboard-card {
+  background: var(--bg2) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 14px !important;
+  color: var(--text) !important;
+  box-shadow: none !important;
+}
+
+.card-header, .block-header {
+  background: transparent !important;
+  border-bottom: 1px solid var(--border) !important;
+  color: var(--text) !important;
+  font-weight: 700 !important;
+}
+
+.card-body {
+  color: var(--text) !important;
+}
+
+/* BUTTONS */
+.btn-primary {
+  background: var(--accent-visual) !important;
+  border-color: var(--accent-visual) !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+}
+
+.btn-secondary {
+  background: var(--bg3) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+  border-radius: 10px !important;
+}
+
+.btn-primary:hover {
+  opacity: 0.85 !important;
+}
+
+/* LINKS */
+a {
+  color: var(--accent-visual) !important;
+}
+
+a:hover {
+  color: var(--accent-reading) !important;
+}
+
+/* TIMELINE */
+.timeline-event-list-item {
+  background: var(--bg3) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 10px !important;
+  color: var(--text) !important;
+  margin-bottom: 8px !important;
+}
+
+/* CALENDAR */
+.calendarwrapper, .maincalendar {
+  background: var(--bg2) !important;
+  border-radius: 14px !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text) !important;
+}
+
+.calendarwrapper table th {
+  color: var(--muted) !important;
+  font-weight: 600 !important;
+}
+
+.calendarwrapper table td {
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+
+/* FORMS */
+.form-control, input, select, textarea {
+  background: var(--bg3) !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text) !important;
+  border-radius: 10px !important;
+}
+
+.form-control:focus {
+  border-color: var(--accent-visual) !important;
+  box-shadow: 0 0 0 3px rgba(94,129,244,0.15) !important;
+}
+
+/* SIDEBAR / DRAWER */
+#nav-drawer, .drawer {
+  background: var(--bg2) !important;
+  border-right: 1px solid var(--border) !important;
+}
+
+.list-group-item {
+  background: transparent !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+.list-group-item:hover {
+  background: var(--bg3) !important;
+  color: var(--accent-visual) !important;
+}
+
+/* TABLE */
+table {
+  color: var(--text) !important;
+}
+
+th {
+  background: var(--bg3) !important;
+  color: var(--muted) !important;
+  border-color: var(--border) !important;
+}
+
+td {
+  border-color: var(--border) !important;
+}
+
+/* COURSE CARDS */
+.coursebox, .course-listitem {
+  background: var(--bg2) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 14px !important;
+}
+
+.coursebox:hover {
+  border-color: var(--accent-visual) !important;
+  transform: translateY(-2px) !important;
+  transition: all 0.2s !important;
+}
+
+/* BADGES */
+.badge-primary { background: var(--accent-visual) !important; }
+.badge-success { background: var(--accent-reading) !important; color: #001a0f !important; }
+.badge-warning { background: var(--accent-audio) !important; color: #1a1200 !important; }
+.badge-danger  { background: var(--accent-ebl) !important; }
+
+/* FOOTER */
+#page-footer {
+  background: var(--bg2) !important;
+  border-top: 1px solid var(--border) !important;
+  color: var(--muted) !important;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--bg3); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }";s:7:"scsspre";s:0:"";s:15:"unaddableblocks";s:45:"navigation,settings,course_list,section_links";s:7:"version";s:10:"2025041400";}

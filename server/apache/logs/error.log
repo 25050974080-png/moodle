@@ -1,0 +1,320 @@
+[Mon Mar 09 14:17:56.152361 2026] [ssl:warn] [pid 13308:tid 488] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Mar 09 14:17:56.201144 2026] [ssl:warn] [pid 13308:tid 488] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Mar 09 14:17:56.250816 2026] [mpm_winnt:notice] [pid 13308:tid 488] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Mon Mar 09 14:17:56.250816 2026] [mpm_winnt:notice] [pid 13308:tid 488] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Mon Mar 09 14:17:56.250816 2026] [core:notice] [pid 13308:tid 488] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/MoodleWindowsInstaller-latest/server/apache -f conf\\httpd.conf'
+[Mon Mar 09 14:17:56.266526 2026] [mpm_winnt:notice] [pid 13308:tid 488] AH00418: Parent: Created child process 15916
+[Mon Mar 09 14:17:56.757528 2026] [ssl:warn] [pid 15916:tid 504] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Mar 09 14:17:56.796467 2026] [ssl:warn] [pid 15916:tid 504] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Mar 09 14:17:56.836853 2026] [mpm_winnt:notice] [pid 15916:tid 504] AH00354: Child: Starting 150 worker threads.
+[Sun Mar 15 14:01:15.110339 2026] [ssl:warn] [pid 5348:tid 492] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Mar 15 14:01:15.150548 2026] [core:warn] [pid 5348:tid 492] AH00098: pid file C:/MoodleWindowsInstaller-latest/server/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Mar 15 14:01:15.152547 2026] [ssl:warn] [pid 5348:tid 492] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Mar 15 14:01:18.332767 2026] [mpm_winnt:notice] [pid 5348:tid 492] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sun Mar 15 14:01:18.332767 2026] [mpm_winnt:notice] [pid 5348:tid 492] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sun Mar 15 14:01:18.332767 2026] [core:notice] [pid 5348:tid 492] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/MoodleWindowsInstaller-latest/server/apache -f conf\\httpd.conf'
+[Sun Mar 15 14:01:18.334774 2026] [mpm_winnt:notice] [pid 5348:tid 492] AH00418: Parent: Created child process 1992
+Apache server shutdown initiated...
+sl:warn] [pid 1992:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Mar 15 14:01:18.628947 2026] [ssl:warn] [pid 1992:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun Mar 15 14:01:18.660133 2026] [mpm_winnt:notice] [pid 1992:tid 452] AH00354: Child: Starting 150 worker threads.
+[Mon Mar 16 01:30:14.725213 2026] [mpm_winnt:notice] [pid 5348:tid 492] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Mar 16 01:30:16.740203 2026] [mpm_winnt:notice] [pid 1992:tid 452] AH00364: Child: All worker threads have exited.
+[Mon Mar 16 01:30:16.884475 2026] [mpm_winnt:notice] [pid 5348:tid 492] AH00430: Parent: Child process 1992 exited successfully.
+[Wed Apr 01 09:06:22.056159 2026] [ssl:warn] [pid 3112:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Apr 01 09:06:22.092262 2026] [ssl:warn] [pid 3112:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Apr 01 09:06:25.749128 2026] [mpm_winnt:notice] [pid 3112:tid 460] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Wed Apr 01 09:06:25.749128 2026] [mpm_winnt:notice] [pid 3112:tid 460] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Wed Apr 01 09:06:25.749128 2026] [core:notice] [pid 3112:tid 460] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/MoodleWindowsInstaller-latest/server/apache -f conf\\httpd.conf'
+[Wed Apr 01 09:06:25.762473 2026] [mpm_winnt:notice] [pid 3112:tid 460] AH00418: Parent: Created child process 11776
+Apache server shutdown initiated...
+sl:warn] [pid 11776:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Apr 01 09:06:26.403758 2026] [ssl:warn] [pid 11776:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Apr 01 09:06:26.479290 2026] [mpm_winnt:notice] [pid 11776:tid 448] AH00354: Child: Starting 150 worker threads.
+[Wed Apr 01 10:03:42.351661 2026] [mpm_winnt:notice] [pid 3112:tid 460] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Apr 01 10:03:44.357476 2026] [mpm_winnt:notice] [pid 11776:tid 448] AH00364: Child: All worker threads have exited.
+[Wed Apr 01 10:03:44.420991 2026] [mpm_winnt:notice] [pid 3112:tid 460] AH00430: Parent: Child process 11776 exited successfully.
+[Wed Apr 01 10:15:47.926495 2026] [ssl:warn] [pid 13924:tid 468] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Apr 01 10:15:47.943439 2026] [ssl:warn] [pid 13924:tid 468] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Apr 01 10:15:48.028649 2026] [mpm_winnt:notice] [pid 13924:tid 468] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Wed Apr 01 10:15:48.028649 2026] [mpm_winnt:notice] [pid 13924:tid 468] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Wed Apr 01 10:15:48.028649 2026] [core:notice] [pid 13924:tid 468] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/MoodleWindowsInstaller-latest/server/apache -f conf\\httpd.conf'
+[Wed Apr 01 10:15:48.031656 2026] [mpm_winnt:notice] [pid 13924:tid 468] AH00418: Parent: Created child process 13948
+Apache server shutdown initiated...
+sl:warn] [pid 13948:tid 468] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Apr 01 10:15:48.287242 2026] [ssl:warn] [pid 13948:tid 468] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Apr 01 10:15:48.319101 2026] [mpm_winnt:notice] [pid 13948:tid 468] AH00354: Child: Starting 150 worker threads.
+[Wed Apr 01 10:23:53.198335 2026] [mpm_winnt:notice] [pid 13924:tid 468] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Apr 01 10:23:55.207484 2026] [mpm_winnt:notice] [pid 13948:tid 468] AH00364: Child: All worker threads have exited.
+[Wed Apr 01 10:23:55.286404 2026] [mpm_winnt:notice] [pid 13924:tid 468] AH00430: Parent: Child process 13948 exited successfully.
+[Wed May 06 09:15:11.389861 2026] [ssl:warn] [pid 13444:tid 220] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed May 06 09:15:11.407654 2026] [ssl:warn] [pid 13444:tid 220] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed May 06 09:15:11.476575 2026] [mpm_winnt:notice] [pid 13444:tid 220] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Wed May 06 09:15:11.476575 2026] [mpm_winnt:notice] [pid 13444:tid 220] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Wed May 06 09:15:11.476575 2026] [core:notice] [pid 13444:tid 220] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/MoodleWindowsInstaller-latest/server/apache -f conf\\httpd.conf'
+[Wed May 06 09:15:11.492394 2026] [mpm_winnt:notice] [pid 13444:tid 220] AH00418: Parent: Created child process 14260
+Apache server shutdown initiated...
+sl:warn] [pid 14260:tid 464] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed May 06 09:15:11.951248 2026] [ssl:warn] [pid 14260:tid 464] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed May 06 09:15:11.980268 2026] [mpm_winnt:notice] [pid 14260:tid 464] AH00354: Child: Starting 150 worker threads.
+[Wed May 06 14:39:27.940498 2026] [mpm_winnt:notice] [pid 13444:tid 220] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed May 06 14:39:29.975189 2026] [mpm_winnt:notice] [pid 14260:tid 464] AH00364: Child: All worker threads have exited.
+[Wed May 06 14:39:30.418057 2026] [mpm_winnt:notice] [pid 13444:tid 220] AH00430: Parent: Child process 14260 exited successfully.
+[Thu May 07 15:29:02.407631 2026] [ssl:warn] [pid 5212:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu May 07 15:29:02.427688 2026] [ssl:warn] [pid 5212:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu May 07 15:29:02.466835 2026] [mpm_winnt:notice] [pid 5212:tid 452] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Thu May 07 15:29:02.466835 2026] [mpm_winnt:notice] [pid 5212:tid 452] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Thu May 07 15:29:02.466835 2026] [core:notice] [pid 5212:tid 452] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/MoodleWindowsInstaller-latest/server/apache -f conf\\httpd.conf'
+[Thu May 07 15:29:02.466835 2026] [mpm_winnt:notice] [pid 5212:tid 452] AH00418: Parent: Created child process 6084
+Apache server shutdown initiated...
+sl:warn] [pid 6084:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu May 07 15:29:02.708393 2026] [ssl:warn] [pid 6084:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu May 07 15:29:02.736197 2026] [mpm_winnt:notice] [pid 6084:tid 448] AH00354: Child: Starting 150 worker threads.
+[Thu May 07 16:16:20.055148 2026] [mpm_winnt:notice] [pid 5212:tid 452] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu May 07 16:16:22.077306 2026] [mpm_winnt:notice] [pid 6084:tid 448] AH00364: Child: All worker threads have exited.
+[Thu May 07 16:16:22.136384 2026] [mpm_winnt:notice] [pid 5212:tid 452] AH00430: Parent: Child process 6084 exited successfully.
+[Tue May 12 16:39:09.539466 2026] [ssl:warn] [pid 12888:tid 468] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue May 12 16:39:09.579230 2026] [ssl:warn] [pid 12888:tid 468] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue May 12 16:39:09.704658 2026] [mpm_winnt:notice] [pid 12888:tid 468] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Tue May 12 16:39:09.704658 2026] [mpm_winnt:notice] [pid 12888:tid 468] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Tue May 12 16:39:09.704658 2026] [core:notice] [pid 12888:tid 468] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/MoodleWindowsInstaller-latest/server/apache -f conf\\httpd.conf'
+[Tue May 12 16:39:09.712269 2026] [mpm_winnt:notice] [pid 12888:tid 468] AH00418: Parent: Created child process 9448
+Apache server shutdown initiated...
+sl:warn] [pid 9448:tid 464] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue May 12 16:39:10.098944 2026] [ssl:warn] [pid 9448:tid 464] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue May 12 16:39:10.131322 2026] [mpm_winnt:notice] [pid 9448:tid 464] AH00354: Child: Starting 150 worker threads.
+[Tue May 12 16:50:27.092407 2026] [mpm_winnt:notice] [pid 12888:tid 468] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue May 12 16:50:29.108652 2026] [mpm_winnt:notice] [pid 9448:tid 464] AH00364: Child: All worker threads have exited.
+[Tue May 12 16:50:29.216764 2026] [mpm_winnt:notice] [pid 12888:tid 468] AH00430: Parent: Child process 9448 exited successfully.
+[Tue May 12 18:21:48.547883 2026] [ssl:warn] [pid 20388:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue May 12 18:21:48.595655 2026] [ssl:warn] [pid 20388:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue May 12 18:21:48.667164 2026] [mpm_winnt:notice] [pid 20388:tid 452] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Tue May 12 18:21:48.667164 2026] [mpm_winnt:notice] [pid 20388:tid 452] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Tue May 12 18:21:48.667164 2026] [core:notice] [pid 20388:tid 452] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/MoodleWindowsInstaller-latest/server/apache -f conf\\httpd.conf'
+[Tue May 12 18:21:48.670702 2026] [mpm_winnt:notice] [pid 20388:tid 452] AH00418: Parent: Created child process 20452
+[Tue May 12 18:21:49.082755 2026] [ssl:warn] [pid 20452:tid 472] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue May 12 18:21:49.115676 2026] [ssl:warn] [pid 20452:tid 472] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue May 12 18:21:49.173169 2026] [mpm_winnt:notice] [pid 20452:tid 472] AH00354: Child: Starting 150 worker threads.
+[Tue May 12 23:56:57.451440 2026] [mpm_winnt:notice] [pid 20388:tid 452] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue May 12 23:56:59.476062 2026] [mpm_winnt:notice] [pid 20452:tid 472] AH00364: Child: All worker threads have exited.
+[Tue May 12 23:56:59.587365 2026] [mpm_winnt:notice] [pid 20388:tid 452] AH00430: Parent: Child process 20452 exited successfully.
+[Wed May 13 08:46:36.113381 2026] [ssl:warn] [pid 6180:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed May 13 08:46:36.146652 2026] [ssl:warn] [pid 6180:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed May 13 08:46:36.273005 2026] [mpm_winnt:notice] [pid 6180:tid 456] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Wed May 13 08:46:36.273005 2026] [mpm_winnt:notice] [pid 6180:tid 456] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Wed May 13 08:46:36.273005 2026] [core:notice] [pid 6180:tid 456] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/MoodleWindowsInstaller-latest/server/apache -f conf\\httpd.conf'
+[Wed May 13 08:46:36.275545 2026] [mpm_winnt:notice] [pid 6180:tid 456] AH00418: Parent: Created child process 8592
+[Wed May 13 08:46:36.618474 2026] [ssl:warn] [pid 8592:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed May 13 08:46:36.650236 2026] [ssl:warn] [pid 8592:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed May 13 08:46:36.692966 2026] [mpm_winnt:notice] [pid 8592:tid 460] AH00354: Child: Starting 150 worker threads.
+[Fri May 15 16:50:02.010928 2026] [ssl:warn] [pid 10736:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri May 15 16:50:02.048847 2026] [core:warn] [pid 10736:tid 372] AH00098: pid file C:/MoodleWindowsInstaller-latest/server/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Fri May 15 16:50:02.055746 2026] [ssl:warn] [pid 10736:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri May 15 16:50:02.148911 2026] [mpm_winnt:notice] [pid 10736:tid 372] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Fri May 15 16:50:02.148911 2026] [mpm_winnt:notice] [pid 10736:tid 372] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Fri May 15 16:50:02.148911 2026] [core:notice] [pid 10736:tid 372] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/MoodleWindowsInstaller-latest/server/apache -f conf\\httpd.conf'
+[Fri May 15 16:50:02.155510 2026] [mpm_winnt:notice] [pid 10736:tid 372] AH00418: Parent: Created child process 7192
+[Fri May 15 16:50:02.545939 2026] [ssl:warn] [pid 7192:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri May 15 16:50:02.585645 2026] [ssl:warn] [pid 7192:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri May 15 16:50:02.639665 2026] [mpm_winnt:notice] [pid 7192:tid 372] AH00354: Child: Starting 150 worker threads.
+[Fri May 15 23:42:00.934436 2026] [mpm_winnt:notice] [pid 10736:tid 372] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Fri May 15 23:42:02.960501 2026] [mpm_winnt:notice] [pid 7192:tid 372] AH00364: Child: All worker threads have exited.
+[Fri May 15 23:42:03.038958 2026] [mpm_winnt:notice] [pid 10736:tid 372] AH00430: Parent: Child process 7192 exited successfully.
+[Sat May 16 20:31:22.775256 2026] [ssl:warn] [pid 6412:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat May 16 20:31:22.841015 2026] [ssl:warn] [pid 6412:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat May 16 20:31:22.952794 2026] [mpm_winnt:notice] [pid 6412:tid 356] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sat May 16 20:31:22.952794 2026] [mpm_winnt:notice] [pid 6412:tid 356] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sat May 16 20:31:22.952794 2026] [core:notice] [pid 6412:tid 356] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/MoodleWindowsInstaller-latest/server/apache -f conf\\httpd.conf'
+[Sat May 16 20:31:22.961664 2026] [mpm_winnt:notice] [pid 6412:tid 356] AH00418: Parent: Created child process 8608
+Apache server shutdown initiated...
+sl:warn] [pid 8608:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat May 16 20:31:23.403672 2026] [ssl:warn] [pid 8608:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat May 16 20:31:23.459251 2026] [mpm_winnt:notice] [pid 8608:tid 376] AH00354: Child: Starting 150 worker threads.
+[Sat May 16 21:58:39.738622 2026] [mpm_winnt:notice] [pid 6412:tid 356] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sat May 16 21:58:41.760630 2026] [mpm_winnt:notice] [pid 8608:tid 376] AH00364: Child: All worker threads have exited.
+[Sat May 16 21:58:41.865194 2026] [mpm_winnt:notice] [pid 6412:tid 356] AH00430: Parent: Child process 8608 exited successfully.
+[Sat May 16 22:22:33.897569 2026] [ssl:warn] [pid 18020:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat May 16 22:22:33.934648 2026] [ssl:warn] [pid 18020:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat May 16 22:22:34.040099 2026] [mpm_winnt:notice] [pid 18020:tid 364] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sat May 16 22:22:34.040099 2026] [mpm_winnt:notice] [pid 18020:tid 364] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sat May 16 22:22:34.040099 2026] [core:notice] [pid 18020:tid 364] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/MoodleWindowsInstaller-latest/server/apache -f conf\\httpd.conf'
+[Sat May 16 22:22:34.046952 2026] [mpm_winnt:notice] [pid 18020:tid 364] AH00418: Parent: Created child process 2032
+Apache server shutdown initiated...
+sl:warn] [pid 2032:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat May 16 22:22:34.515634 2026] [ssl:warn] [pid 2032:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sat May 16 22:22:34.550132 2026] [mpm_winnt:notice] [pid 2032:tid 388] AH00354: Child: Starting 150 worker threads.
+[Sat May 16 23:18:10.800469 2026] [mpm_winnt:notice] [pid 18020:tid 364] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sat May 16 23:18:12.823191 2026] [mpm_winnt:notice] [pid 2032:tid 388] AH00364: Child: All worker threads have exited.
+[Sat May 16 23:18:12.904860 2026] [mpm_winnt:notice] [pid 18020:tid 364] AH00430: Parent: Child process 2032 exited successfully.
+[Sun May 17 00:03:15.454957 2026] [ssl:warn] [pid 7592:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 00:03:15.495594 2026] [ssl:warn] [pid 7592:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 00:03:15.588961 2026] [mpm_winnt:notice] [pid 7592:tid 356] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sun May 17 00:03:15.588961 2026] [mpm_winnt:notice] [pid 7592:tid 356] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sun May 17 00:03:15.588961 2026] [core:notice] [pid 7592:tid 356] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/MoodleWindowsInstaller-latest/server/apache -f conf\\httpd.conf'
+[Sun May 17 00:03:15.588961 2026] [mpm_winnt:notice] [pid 7592:tid 356] AH00418: Parent: Created child process 7084
+[Sun May 17 00:03:15.946630 2026] [ssl:warn] [pid 7084:tid 412] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 00:03:15.986580 2026] [ssl:warn] [pid 7084:tid 412] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 00:03:16.031194 2026] [mpm_winnt:notice] [pid 7084:tid 412] AH00354: Child: Starting 150 worker threads.
+[Sun May 17 00:16:54.200746 2026] [mpm_winnt:notice] [pid 7592:tid 356] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 17 00:16:56.207496 2026] [mpm_winnt:notice] [pid 7084:tid 412] AH00364: Child: All worker threads have exited.
+[Sun May 17 00:16:56.280209 2026] [mpm_winnt:notice] [pid 7592:tid 356] AH00430: Parent: Child process 7084 exited successfully.
+[Sun May 17 14:02:41.123785 2026] [ssl:warn] [pid 18840:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:02:41.165310 2026] [ssl:warn] [pid 18840:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:02:41.284592 2026] [mpm_winnt:notice] [pid 18840:tid 384] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sun May 17 14:02:41.284592 2026] [mpm_winnt:notice] [pid 18840:tid 384] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sun May 17 14:02:41.284592 2026] [core:notice] [pid 18840:tid 384] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/moodle/server/apache -f conf\\httpd.conf'
+[Sun May 17 14:02:41.294654 2026] [mpm_winnt:notice] [pid 18840:tid 384] AH00418: Parent: Created child process 3660
+[Sun May 17 14:02:41.791911 2026] [ssl:warn] [pid 3660:tid 228] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:02:41.840388 2026] [ssl:warn] [pid 3660:tid 228] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:02:41.883457 2026] [mpm_winnt:notice] [pid 3660:tid 228] AH00354: Child: Starting 150 worker threads.
+[Sun May 17 14:07:51.373100 2026] [mpm_winnt:notice] [pid 18840:tid 384] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+Apache server shutdown initiated...
+[Sun May 17 14:08:22.095767 2026] [mpm_winnt:notice] [pid 3660:tid 228] AH00364: Child: All worker threads have exited.
+[Sun May 17 14:08:25.018096 2026] [ssl:warn] [pid 3200:tid 360] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:08:25.052458 2026] [core:warn] [pid 3200:tid 360] AH00098: pid file C:/moodle/server/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun May 17 14:08:25.054210 2026] [ssl:warn] [pid 3200:tid 360] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:08:25.092773 2026] [mpm_winnt:notice] [pid 3200:tid 360] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sun May 17 14:08:25.092773 2026] [mpm_winnt:notice] [pid 3200:tid 360] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sun May 17 14:08:25.092773 2026] [core:notice] [pid 3200:tid 360] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/moodle/server/apache -f conf\\httpd.conf'
+[Sun May 17 14:08:25.092773 2026] [mpm_winnt:notice] [pid 3200:tid 360] AH00418: Parent: Created child process 1624
+[Sun May 17 14:08:25.378650 2026] [ssl:warn] [pid 1624:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:08:25.408483 2026] [ssl:warn] [pid 1624:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:08:25.442351 2026] [mpm_winnt:notice] [pid 1624:tid 372] AH00354: Child: Starting 150 worker threads.
+[Sun May 17 14:08:40.636553 2026] [php:error] [pid 1624:tid 1992] [client ::1:61356] PHP Parse error:  syntax error, unexpected identifier "C" in C:\\moodle\\server\\moodle\\config.php on line 22
+[Sun May 17 14:08:42.483676 2026] [php:error] [pid 1624:tid 1984] [client ::1:59801] PHP Parse error:  syntax error, unexpected identifier "C" in C:\\moodle\\server\\moodle\\config.php on line 22
+[Sun May 17 14:08:48.106280 2026] [php:error] [pid 1624:tid 1992] [client ::1:61927] PHP Parse error:  syntax error, unexpected identifier "C" in C:\\moodle\\server\\moodle\\config.php on line 22
+[Sun May 17 14:09:07.202279 2026] [php:error] [pid 1624:tid 1984] [client ::1:49608] PHP Parse error:  syntax error, unexpected identifier "C" in C:\\moodle\\server\\moodle\\config.php on line 22
+[Sun May 17 14:09:46.700421 2026] [mpm_winnt:notice] [pid 3200:tid 360] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 17 14:10:16.714226 2026] [mpm_winnt:notice] [pid 3200:tid 360] AH00431: Parent: Forcing termination of child process 1624
+[Sun May 17 14:16:20.054348 2026] [ssl:warn] [pid 11312:tid 360] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:16:20.086247 2026] [ssl:warn] [pid 11312:tid 360] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:16:20.124660 2026] [mpm_winnt:notice] [pid 11312:tid 360] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sun May 17 14:16:20.124660 2026] [mpm_winnt:notice] [pid 11312:tid 360] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sun May 17 14:16:20.124660 2026] [core:notice] [pid 11312:tid 360] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/moodle/server/apache -f conf\\httpd.conf'
+[Sun May 17 14:16:20.126666 2026] [mpm_winnt:notice] [pid 11312:tid 360] AH00418: Parent: Created child process 17260
+[Sun May 17 14:16:20.414150 2026] [ssl:warn] [pid 17260:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:16:20.437084 2026] [ssl:warn] [pid 17260:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:16:20.465800 2026] [mpm_winnt:notice] [pid 17260:tid 368] AH00354: Child: Starting 150 worker threads.
+[Sun May 17 14:17:22.878022 2026] [php:error] [pid 17260:tid 1956] [client ::1:64042] PHP Parse error:  syntax error, unexpected identifier "C" in C:\\moodle\\server\\moodle\\config.php on line 22
+[Sun May 17 14:21:55.177967 2026] [mpm_winnt:notice] [pid 11312:tid 360] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 17 14:21:57.196685 2026] [mpm_winnt:notice] [pid 17260:tid 368] AH00364: Child: All worker threads have exited.
+[Sun May 17 14:21:57.228876 2026] [mpm_winnt:notice] [pid 11312:tid 360] AH00430: Parent: Child process 17260 exited successfully.
+[Sun May 17 14:22:34.119161 2026] [ssl:warn] [pid 1312:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:22:34.142275 2026] [ssl:warn] [pid 1312:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:22:34.187738 2026] [mpm_winnt:notice] [pid 1312:tid 388] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sun May 17 14:22:34.187738 2026] [mpm_winnt:notice] [pid 1312:tid 388] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sun May 17 14:22:34.187738 2026] [core:notice] [pid 1312:tid 388] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/moodle/server/apache -f conf\\httpd.conf'
+[Sun May 17 14:22:34.189770 2026] [mpm_winnt:notice] [pid 1312:tid 388] AH00418: Parent: Created child process 16332
+[Sun May 17 14:22:34.470968 2026] [ssl:warn] [pid 16332:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:22:34.490085 2026] [ssl:warn] [pid 16332:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:22:34.525610 2026] [mpm_winnt:notice] [pid 16332:tid 356] AH00354: Child: Starting 150 worker threads.
+[Sun May 17 14:37:19.870755 2026] [mpm_winnt:notice] [pid 1312:tid 388] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 17 14:37:21.882086 2026] [mpm_winnt:notice] [pid 16332:tid 356] AH00364: Child: All worker threads have exited.
+[Sun May 17 14:37:21.957017 2026] [mpm_winnt:notice] [pid 1312:tid 388] AH00430: Parent: Child process 16332 exited successfully.
+[Sun May 17 14:37:50.155613 2026] [ssl:warn] [pid 13176:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:37:50.192756 2026] [ssl:warn] [pid 13176:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:37:50.238779 2026] [mpm_winnt:notice] [pid 13176:tid 364] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sun May 17 14:37:50.238779 2026] [mpm_winnt:notice] [pid 13176:tid 364] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sun May 17 14:37:50.238779 2026] [core:notice] [pid 13176:tid 364] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/moodle/server/apache -f conf\\httpd.conf'
+[Sun May 17 14:37:50.240788 2026] [mpm_winnt:notice] [pid 13176:tid 364] AH00418: Parent: Created child process 10560
+[Sun May 17 14:37:50.590937 2026] [ssl:warn] [pid 10560:tid 380] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:37:50.630254 2026] [ssl:warn] [pid 10560:tid 380] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:37:50.671505 2026] [mpm_winnt:notice] [pid 10560:tid 380] AH00354: Child: Starting 150 worker threads.
+[Sun May 17 14:42:22.338090 2026] [mpm_winnt:notice] [pid 13176:tid 364] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 17 14:42:24.351266 2026] [mpm_winnt:notice] [pid 10560:tid 380] AH00364: Child: All worker threads have exited.
+[Sun May 17 14:42:24.420724 2026] [mpm_winnt:notice] [pid 13176:tid 364] AH00430: Parent: Child process 10560 exited successfully.
+[Sun May 17 14:42:39.165924 2026] [ssl:warn] [pid 16240:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:42:39.204199 2026] [ssl:warn] [pid 16240:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:42:39.256638 2026] [mpm_winnt:notice] [pid 16240:tid 368] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sun May 17 14:42:39.256638 2026] [mpm_winnt:notice] [pid 16240:tid 368] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sun May 17 14:42:39.256638 2026] [core:notice] [pid 16240:tid 368] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/moodle/server/apache -f conf\\httpd.conf'
+[Sun May 17 14:42:39.260706 2026] [mpm_winnt:notice] [pid 16240:tid 368] AH00418: Parent: Created child process 8472
+[Sun May 17 14:42:39.621404 2026] [ssl:warn] [pid 8472:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:42:39.656635 2026] [ssl:warn] [pid 8472:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:42:39.698946 2026] [mpm_winnt:notice] [pid 8472:tid 372] AH00354: Child: Starting 150 worker threads.
+[Sun May 17 14:49:41.432218 2026] [mpm_winnt:notice] [pid 16240:tid 368] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 17 14:49:43.444139 2026] [mpm_winnt:notice] [pid 8472:tid 372] AH00364: Child: All worker threads have exited.
+[Sun May 17 14:49:43.517192 2026] [mpm_winnt:notice] [pid 16240:tid 368] AH00430: Parent: Child process 8472 exited successfully.
+[Sun May 17 14:50:06.163979 2026] [ssl:warn] [pid 11268:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:50:06.211137 2026] [ssl:warn] [pid 11268:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:50:06.256895 2026] [mpm_winnt:notice] [pid 11268:tid 364] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sun May 17 14:50:06.256895 2026] [mpm_winnt:notice] [pid 11268:tid 364] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sun May 17 14:50:06.256895 2026] [core:notice] [pid 11268:tid 364] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/moodle/server/apache -f conf\\httpd.conf'
+[Sun May 17 14:50:06.265051 2026] [mpm_winnt:notice] [pid 11268:tid 364] AH00418: Parent: Created child process 13680
+[Sun May 17 14:50:06.609015 2026] [ssl:warn] [pid 13680:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:50:06.648547 2026] [ssl:warn] [pid 13680:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:50:06.689918 2026] [mpm_winnt:notice] [pid 13680:tid 356] AH00354: Child: Starting 150 worker threads.
+[Sun May 17 14:53:22.257701 2026] [mpm_winnt:notice] [pid 11268:tid 364] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 17 14:53:24.273274 2026] [mpm_winnt:notice] [pid 13680:tid 356] AH00364: Child: All worker threads have exited.
+[Sun May 17 14:53:24.321302 2026] [mpm_winnt:notice] [pid 11268:tid 364] AH00430: Parent: Child process 13680 exited successfully.
+[Sun May 17 14:54:47.597095 2026] [ssl:warn] [pid 9756:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:54:47.639824 2026] [ssl:warn] [pid 9756:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:54:47.680816 2026] [mpm_winnt:notice] [pid 9756:tid 388] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sun May 17 14:54:47.680816 2026] [mpm_winnt:notice] [pid 9756:tid 388] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sun May 17 14:54:47.680816 2026] [core:notice] [pid 9756:tid 388] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/moodle/server/apache -f conf\\httpd.conf'
+[Sun May 17 14:54:47.688963 2026] [mpm_winnt:notice] [pid 9756:tid 388] AH00418: Parent: Created child process 13372
+[Sun May 17 14:54:48.036656 2026] [ssl:warn] [pid 13372:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:54:48.066873 2026] [ssl:warn] [pid 13372:tid 388] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:54:48.118779 2026] [mpm_winnt:notice] [pid 13372:tid 388] AH00354: Child: Starting 150 worker threads.
+[Sun May 17 14:58:00.113335 2026] [mpm_winnt:notice] [pid 9756:tid 388] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 17 14:58:02.118559 2026] [mpm_winnt:notice] [pid 13372:tid 388] AH00364: Child: All worker threads have exited.
+[Sun May 17 14:58:02.162175 2026] [mpm_winnt:notice] [pid 9756:tid 388] AH00430: Parent: Child process 13372 exited successfully.
+[Sun May 17 14:58:18.530418 2026] [ssl:warn] [pid 3384:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:58:18.575127 2026] [ssl:warn] [pid 3384:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:58:18.616907 2026] [mpm_winnt:notice] [pid 3384:tid 364] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sun May 17 14:58:18.616907 2026] [mpm_winnt:notice] [pid 3384:tid 364] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sun May 17 14:58:18.616907 2026] [core:notice] [pid 3384:tid 364] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/moodle/server/apache -f conf\\httpd.conf'
+[Sun May 17 14:58:18.631684 2026] [mpm_winnt:notice] [pid 3384:tid 364] AH00418: Parent: Created child process 1620
+Apache server shutdown initiated...
+sl:warn] [pid 1620:tid 360] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:58:19.026851 2026] [ssl:warn] [pid 1620:tid 360] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 14:58:19.067100 2026] [mpm_winnt:notice] [pid 1620:tid 360] AH00354: Child: Starting 150 worker threads.
+[Sun May 17 16:54:12.333297 2026] [mpm_winnt:notice] [pid 3384:tid 364] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 17 16:54:14.366138 2026] [mpm_winnt:notice] [pid 1620:tid 360] AH00364: Child: All worker threads have exited.
+[Sun May 17 16:54:14.490045 2026] [mpm_winnt:notice] [pid 3384:tid 364] AH00430: Parent: Child process 1620 exited successfully.
+[Sun May 17 16:54:33.657137 2026] [ssl:warn] [pid 15716:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 16:54:33.704348 2026] [ssl:warn] [pid 15716:tid 384] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 16:54:33.754907 2026] [mpm_winnt:notice] [pid 15716:tid 384] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sun May 17 16:54:33.754907 2026] [mpm_winnt:notice] [pid 15716:tid 384] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sun May 17 16:54:33.754907 2026] [core:notice] [pid 15716:tid 384] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/moodle/server/apache -f conf\\httpd.conf'
+[Sun May 17 16:54:33.757974 2026] [mpm_winnt:notice] [pid 15716:tid 384] AH00418: Parent: Created child process 19544
+Apache server shutdown initiated...
+sl:warn] [pid 19544:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 16:54:34.189965 2026] [ssl:warn] [pid 19544:tid 376] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 16:54:34.230858 2026] [mpm_winnt:notice] [pid 19544:tid 376] AH00354: Child: Starting 150 worker threads.
+[Sun May 17 16:54:35.348779 2026] [mpm_winnt:notice] [pid 15716:tid 384] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 17 16:54:37.366383 2026] [mpm_winnt:notice] [pid 19544:tid 376] AH00364: Child: All worker threads have exited.
+[Sun May 17 16:54:37.413817 2026] [mpm_winnt:notice] [pid 15716:tid 384] AH00430: Parent: Child process 19544 exited successfully.
+[Sun May 17 16:54:44.651492 2026] [ssl:warn] [pid 1608:tid 240] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 16:54:44.693463 2026] [ssl:warn] [pid 1608:tid 240] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 16:54:44.734065 2026] [mpm_winnt:notice] [pid 1608:tid 240] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Sun May 17 16:54:44.734065 2026] [mpm_winnt:notice] [pid 1608:tid 240] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Sun May 17 16:54:44.734065 2026] [core:notice] [pid 1608:tid 240] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/moodle/server/apache -f conf\\httpd.conf'
+[Sun May 17 16:54:44.734065 2026] [mpm_winnt:notice] [pid 1608:tid 240] AH00418: Parent: Created child process 22344
+Apache server shutdown initiated...
+sl:warn] [pid 22344:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 16:54:45.292560 2026] [ssl:warn] [pid 22344:tid 372] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Sun May 17 16:54:45.339803 2026] [mpm_winnt:notice] [pid 22344:tid 372] AH00354: Child: Starting 150 worker threads.
+[Sun May 17 16:55:06.961130 2026] [mpm_winnt:notice] [pid 1608:tid 240] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 17 16:55:08.988468 2026] [mpm_winnt:notice] [pid 22344:tid 372] AH00364: Child: All worker threads have exited.
+[Sun May 17 16:55:09.020084 2026] [mpm_winnt:notice] [pid 1608:tid 240] AH00430: Parent: Child process 22344 exited successfully.
+[Mon May 18 15:16:37.727091 2026] [ssl:warn] [pid 2820:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon May 18 15:16:37.761474 2026] [ssl:warn] [pid 2820:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon May 18 15:16:37.829492 2026] [mpm_winnt:notice] [pid 2820:tid 368] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Mon May 18 15:16:37.829492 2026] [mpm_winnt:notice] [pid 2820:tid 368] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Mon May 18 15:16:37.829492 2026] [core:notice] [pid 2820:tid 368] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/moodle/server/apache -f conf\\httpd.conf'
+[Mon May 18 15:16:37.845520 2026] [mpm_winnt:notice] [pid 2820:tid 368] AH00418: Parent: Created child process 10640
+[Mon May 18 15:16:38.115753 2026] [ssl:warn] [pid 10640:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon May 18 15:16:38.141314 2026] [ssl:warn] [pid 10640:tid 368] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon May 18 15:16:38.170765 2026] [mpm_winnt:notice] [pid 10640:tid 368] AH00354: Child: Starting 150 worker threads.
+[Mon May 18 17:02:35.999999 2026] [php:notice] [pid 10640:tid 1792] [client ::1:58163] Default exception handler: Cannot downgrade theme_boost_union from 2025041460 to 2023010508. Debug: \r\nError code: cannotdowngrade\n* line 781 of \\lib\\upgradelib.php: downgrade_exception thrown\n* line 1943 of \\lib\\upgradelib.php: call to upgrade_plugins()\n* line 719 of \\admin\\index.php: call to upgrade_noncore()\n, referer: http://localhost/admin/index.php?cache=0&confirmrelease=1&confirmplugincheck=0&confirmupgrade=1
+[Tue May 19 17:43:14.068033 2026] [ssl:warn] [pid 14000:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue May 19 17:43:14.109540 2026] [core:warn] [pid 14000:tid 364] AH00098: pid file C:/moodle/server/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue May 19 17:43:14.109540 2026] [ssl:warn] [pid 14000:tid 364] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue May 19 17:43:14.153501 2026] [mpm_winnt:notice] [pid 14000:tid 364] AH00455: Apache/2.4.56 (Win64) OpenSSL/1.1.1t PHP/8.2.4 configured -- resuming normal operations
+[Tue May 19 17:43:14.153501 2026] [mpm_winnt:notice] [pid 14000:tid 364] AH00456: Apache Lounge VS16 Server built: Mar  7 2023 13:21:03
+[Tue May 19 17:43:14.153501 2026] [core:notice] [pid 14000:tid 364] AH00094: Command line: 'apache\\bin\\httpd.exe -d C:/moodle/server/apache -f conf\\httpd.conf'
+[Tue May 19 17:43:14.153501 2026] [mpm_winnt:notice] [pid 14000:tid 364] AH00418: Parent: Created child process 12948
+[Tue May 19 17:43:14.411593 2026] [ssl:warn] [pid 12948:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue May 19 17:43:14.438784 2026] [ssl:warn] [pid 12948:tid 356] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue May 19 17:43:14.478112 2026] [mpm_winnt:notice] [pid 12948:tid 356] AH00354: Child: Starting 150 worker threads.

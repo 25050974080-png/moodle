@@ -1,0 +1,446 @@
+O:26:"core_cache\version_wrapper":2:{s:4:"data";O:8:"stdClass":9:{s:7:"modinfo";a:24:{i:39;O:8:"stdClass":18:{s:2:"id";s:1:"2";s:2:"cm";s:2:"39";s:3:"mod";s:5:"label";s:7:"section";s:1:"0";s:13:"sectionnumber";s:1:"0";s:9:"sectionid";s:1:"8";s:6:"module";s:2:"12";s:5:"added";s:10:"1778938807";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:15:"showdescription";s:1:"1";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:56:"🎓 FLEXIBLE LEARNING CLASS Belajar dengan cara yang...";s:7:"content";s:2883:"<div class="no-overflow"><div style="background: linear-gradient(135deg,#4F46E5 0%,#7C3AED 50%,#9333EA 100%); padding: 55px; border-radius: 32px; position: relative; overflow: hidden; font-family: Poppins,sans-serif; box-shadow: 0 20px 50px rgba(79,70,229,0.25); margin-bottom: 35px; color: white;">
+<div style="position: absolute; top: -60px; right: -60px; width: 220px; height: 220px; background: rgba(255,255,255,0.1); border-radius: 50%;"> </div>
+<div style="position: absolute; bottom: -80px; left: -80px; width: 250px; height: 250px; background: rgba(255,255,255,0.08); border-radius: 50%;"> </div>
+<div style="position: relative; z-index: 2;">
+<div style="display: inline-block; background: rgba(255,255,255,0.15); padding: 10px 18px; border-radius: 999px; font-size: 14px; font-weight: 600; margin-bottom: 20px; backdrop-filter: blur(10px);">✨ FLEXIBLE LEARNING EXPERIENCE</div>
+<h1 style="font-size: 52px; line-height: 1.1; margin-bottom: 18px; font-weight: 800; max-width: 700px;">🎓 Learn Your Own Way</h1>
+<p style="font-size: 20px; line-height: 1.9; max-width: 760px; opacity: 0.96; margin-bottom: 30px;">Pilih gaya belajar yang paling nyaman untukmu dan nikmati pengalaman belajar yang lebih personal, fleksibel, dan interaktif.</p>
+<div style="display: flex; gap: 15px; flex-wrap: wrap;">
+<div style="background: white; color: #4f46e5; padding: 16px 24px; border-radius: 18px; font-weight: bold; box-shadow: 0 10px 25px rgba(0,0,0,0.15);">🚀 Start Learning</div>
+<div style="background: rgba(255,255,255,0.12); padding: 16px 24px; border-radius: 18px; font-weight: 600; border: 1px solid rgba(255,255,255,0.15); backdrop-filter: blur(10px);">🧠 EBL Interactive Quiz</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); gap: 18px; margin-top: 40px;">
+<div style="background: rgba(255,255,255,0.12); padding: 20px; border-radius: 20px; backdrop-filter: blur(10px);">
+<div style="font-size: 30px; margin-bottom: 10px;">🎥</div>
+<div style="font-size: 18px; font-weight: bold;">Visual</div>
+<div style="opacity: 0.85; font-size: 14px; margin-top: 5px;">Video &amp; Infografis</div>
+</div>
+<div style="background: rgba(255,255,255,0.12); padding: 20px; border-radius: 20px; backdrop-filter: blur(10px);">
+<div style="font-size: 30px; margin-bottom: 10px;">📚</div>
+<div style="font-size: 18px; font-weight: bold;">Reading</div>
+<div style="opacity: 0.85; font-size: 14px; margin-top: 5px;">Modul &amp; Ringkasan</div>
+</div>
+<div style="background: rgba(255,255,255,0.12); padding: 20px; border-radius: 20px; backdrop-filter: blur(10px);">
+<div style="font-size: 30px; margin-bottom: 10px;">🎧</div>
+<div style="font-size: 18px; font-weight: bold;">Audio</div>
+<div style="opacity: 0.85; font-size: 14px; margin-top: 5px;">Podcast &amp; Voice</div>
+</div>
+</div>
+</div>
+</div></div>";}i:24;O:8:"stdClass":17:{s:2:"id";s:1:"5";s:2:"cm";s:2:"24";s:3:"mod";s:5:"forum";s:7:"section";s:1:"0";s:13:"sectionnumber";s:1:"0";s:9:"sectionid";s:1:"8";s:6:"module";s:1:"8";s:5:"added";s:10:"1778034054";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";N;s:4:"name";s:13:"Announcements";s:10:"customdata";a:1:{s:12:"trackingtype";s:1:"1";}}i:25;O:8:"stdClass":16:{s:2:"id";s:1:"1";s:2:"cm";s:2:"25";s:3:"mod";s:6:"choice";s:7:"section";s:1:"0";s:13:"sectionnumber";s:1:"0";s:9:"sectionid";s:1:"8";s:6:"module";s:1:"4";s:5:"added";s:10:"1778034167";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:21:"Pilih gaya belajar mu";}i:32;O:8:"stdClass":19:{s:2:"id";s:2:"12";s:2:"cm";s:2:"32";s:3:"mod";s:8:"resource";s:7:"section";s:1:"0";s:13:"sectionnumber";s:1:"0";s:9:"sectionid";s:1:"8";s:6:"module";s:2:"18";s:5:"added";s:10:"1778598810";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:12:"availability";s:67:"{"op":"&","c":[{"type":"completion","cm":28,"e":1}],"showc":[true]}";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"icon";s:7:"f/video";s:4:"name";s:43:"Audio Perencanaan dan Pengalamatan Jaringan";s:10:"customdata";a:3:{s:10:"filtericon";b:1;s:14:"displayoptions";s:168:"a:3:{s:10:"printintro";i:1;s:8:"showtype";i:1;s:11:"filedetails";a:3:{s:4:"type";s:17:"Video file (MPEG)";s:8:"mimetype";s:10:"video/mpeg";s:9:"extension";s:4:"MPEG";}}";s:7:"display";i:1;}}i:33;O:8:"stdClass":19:{s:2:"id";s:2:"13";s:2:"cm";s:2:"33";s:3:"mod";s:8:"resource";s:7:"section";s:1:"0";s:13:"sectionnumber";s:1:"0";s:9:"sectionid";s:1:"8";s:6:"module";s:2:"18";s:5:"added";s:10:"1778599806";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:12:"availability";s:55:"{"op":"&","c":[{"type":"group","id":1}],"showc":[true]}";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"icon";s:7:"f/video";s:4:"name";s:43:"Audio Perencanaan dan Pengalamatan Jaringan";s:10:"customdata";a:3:{s:10:"filtericon";b:1;s:14:"displayoptions";s:168:"a:3:{s:10:"printintro";i:1;s:8:"showtype";i:1;s:11:"filedetails";a:3:{s:4:"type";s:17:"Video file (MPEG)";s:8:"mimetype";s:10:"video/mpeg";s:9:"extension";s:4:"MPEG";}}";s:7:"display";i:1;}}i:46;O:8:"stdClass":18:{s:2:"id";s:1:"9";s:2:"cm";s:2:"46";s:3:"mod";s:5:"label";s:7:"section";s:1:"0";s:13:"sectionnumber";s:1:"0";s:9:"sectionid";s:1:"8";s:6:"module";s:2:"12";s:5:"added";s:10:"1778939745";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:15:"showdescription";s:1:"1";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:58:"✨ FLEXIBLE LEARNING SYSTEM 🎓 Learn Smarter, Your W...";s:7:"content";s:2869:"<div class="no-overflow"><div style="background: #F8FAFC; padding: 30px; font-family: Poppins,sans-serif;"><!-- HERO -->
+<div style="background: linear-gradient(135deg,#4F46E5,#7C3AED,#9333EA); padding: 60px; border-radius: 35px; color: white; position: relative; overflow: hidden; box-shadow: 0 20px 50px rgba(79,70,229,0.25); margin-bottom: 40px;">
+<div style="position: absolute; top: -70px; right: -70px; width: 250px; height: 250px; border-radius: 50%; background: rgba(255,255,255,0.1);"> </div>
+<div style="position: absolute; bottom: -80px; left: -80px; width: 280px; height: 280px; border-radius: 50%; background: rgba(255,255,255,0.08);"> </div>
+<div style="position: relative; z-index: 2;">
+<div style="display: inline-block; background: rgba(255,255,255,0.15); padding: 10px 18px; border-radius: 999px; margin-bottom: 20px; font-weight: 600;">✨ FLEXIBLE LEARNING SYSTEM</div>
+<h1 style="font-size: 58px; line-height: 1.1; margin-bottom: 20px; max-width: 750px;">🎓 Learn Smarter, Your Way.</h1>
+<p style="font-size: 20px; line-height: 1.9; max-width: 760px; opacity: 0.95;">Nikmati pengalaman belajar modern dengan sistem flexible learning yang memungkinkanmu memilih gaya belajar sendiri.</p>
+<div style="display: flex; gap: 18px; flex-wrap: wrap; margin-top: 35px;">
+<div style="background: white; color: #4f46e5; padding: 18px 26px; border-radius: 18px; font-weight: bold; box-shadow: 0 10px 25px rgba(0,0,0,0.15);">🚀 Start Learning</div>
+<div style="background: rgba(255,255,255,0.12); padding: 18px 26px; border-radius: 18px; font-weight: bold; border: 1px solid rgba(255,255,255,0.15);">🧠 EBL Quiz Included</div>
+</div>
+</div>
+</div>
+<!-- LEARNING STYLE -->
+<div style="margin-bottom: 50px;">
+<h1 style="font-size: 42px; color: #1e293b; margin-bottom: 10px;">🧭 Choose Your Learning Style</h1>
+<p style="font-size: 18px; color: #64748b; margin-bottom: 30px;">Pilih metode belajar yang paling cocok untukmu.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap: 25px;">
+<div style="background: linear-gradient(180deg,#EFF6FF,#DBEAFE); padding: 35px; border-radius: 30px; border: 2px solid #3B82F6; box-shadow: 0 15px 35px rgba(59,130,246,0.15);">
+<div style="font-size: 55px;">🎥</div>
+<h2 style="font-size: 32px; color: #1e3a8a;">Visual</h2>
+<p style="line-height: 1.9; color: #334155;">Belajar dengan video, diagram, dan visual interaktif.</p>
+<div style="margin-top: 25px; background: #3B82F6; color: white; padding: 16px; border-radius: 18px; text-align: center; font-weight: bold;">Choose Visual</div>
+</div>
+<div style="background: linear-gradient(180deg,#ECFDF5,#D1FAE5); padding: 35px; border-radius: 30px; border: 2px solid #10B981; box-shadow: 0 15px 35px rgba(16,185,129,0.15);">
+<div style="font-size: 55px;">📚</div>
+</div>
+</div>
+</div>
+</div></div>";}i:47;O:8:"stdClass":18:{s:2:"id";s:2:"10";s:2:"cm";s:2:"47";s:3:"mod";s:5:"label";s:7:"section";s:1:"0";s:13:"sectionnumber";s:1:"0";s:9:"sectionid";s:1:"8";s:6:"module";s:2:"12";s:5:"added";s:10:"1779011252";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:15:"showdescription";s:1:"1";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:53:"Ubah gaya belajar? Jika kamu reset, pilihan gaya b...";s:7:"content";s:16081:"<div class="no-overflow"><!-- CONFIRM RESET MODAL -->
+<div id="modal-reset" class="modal-overlay">
+<div class="modal">
+<h3>Ubah gaya belajar?</h3>
+<p>Jika kamu reset, pilihan gaya belajar dan keanggotaan grup akan dihapus. Kamu harus memilih ulang dari awal.</p>
+<div class="modal-btns"><button class="btn-ghost">Batal</button> <button class="btn-primary"><i class="ti ti-refresh"></i> Reset &amp; Mulai Ulang</button></div>
+</div>
+</div>
+<div class="page"><!-- HERO -->
+<div class="hero" style="position: relative;">
+<div class="hero-badge">Networking &amp; Infrastructure</div>
+<h1>Perencanaan dan Pengalamatan Jaringan</h1>
+<p class="hero-sub">Pilih gaya belajarmu dan bergabunglah ke grup yang sesuai. Materi, video, dan kuis akan terbuka setelah kamu menyelesaikan dua langkah ini.</p>
+<div class="hero-meta">
+<div class="meta-chip"><i class="ti ti-users"></i> 128 Peserta</div>
+<div class="meta-chip"><i class="ti ti-clock"></i> 24 Jam Total</div>
+<div class="meta-chip"><i class="ti ti-certificate"></i> Sertifikat</div>
+<div class="meta-chip"><i class="ti ti-palette"></i> 3 Gaya Belajar</div>
+</div>
+<button id="btn-reset" class="btn-reset hidden"> <i class="ti ti-refresh"></i> Ubah Pilihan </button></div>
+<!-- STEP BAR -->
+<div class="stepbar">
+<div id="st1" class="step active">
+<div id="sn1" class="step-num">1</div>
+Pilih Gaya Belajar</div>
+<div id="sl1" class="step-line"></div>
+<div id="st2" class="step">
+<div id="sn2" class="step-num">2</div>
+Masuk Grup</div>
+<div id="sl2" class="step-line"></div>
+<div id="st3" class="step">
+<div id="sn3" class="step-num">3</div>
+Akses Materi &amp; Kuis</div>
+</div>
+<!-- ======== STEP 1: PILIH GAYA BELAJAR ======== -->
+<div id="view-1" class="section">
+<div class="info-banner"><i class="ti ti-info-circle"></i> Pilih <strong>satu gaya belajar</strong> yang paling nyaman untukmu. Setelah memilih, kamu akan diarahkan ke grup yang sesuai. Gaya belajar lain akan dikunci khusus untuk pemiliknya masing-masing.</div>
+<div class="style-grid"><!-- Visual -->
+<div id="sc-visual" class="style-card">
+<div class="check-ring"> </div>
+<div class="style-icon si-visual"> </div>
+<h3>Visual</h3>
+<p>Belajar lewat diagram, infografis, animasi, dan video penjelasan konsep jaringan.</p>
+<div style="margin-top: .9rem; display: flex; flex-wrap: wrap; gap: 5px;"><span style="font-size: 10px; color: #c4b5fd; background: rgba(139,92,246,.1); border: 1px solid rgba(139,92,246,.2); padding: 2px 7px; border-radius: 20px;">Video</span> <span style="font-size: 10px; color: #c4b5fd; background: rgba(139,92,246,.1); border: 1px solid rgba(139,92,246,.2); padding: 2px 7px; border-radius: 20px;">Infografis</span> <span style="font-size: 10px; color: #c4b5fd; background: rgba(139,92,246,.1); border: 1px solid rgba(139,92,246,.2); padding: 2px 7px; border-radius: 20px;">Animasi</span></div>
+</div>
+<!-- Audio -->
+<div id="sc-audio" class="style-card">
+<div class="check-ring"> </div>
+<div class="style-icon si-audio"> </div>
+<h3>Audio</h3>
+<p>Belajar lewat podcast, rekaman kuliah, dan penjelasan suara interaktif tentang jaringan.</p>
+<div style="margin-top: .9rem; display: flex; flex-wrap: wrap; gap: 5px;"><span style="font-size: 10px; color: #fcd34d; background: rgba(245,158,11,.1); border: 1px solid rgba(245,158,11,.2); padding: 2px 7px; border-radius: 20px;">Podcast</span> <span style="font-size: 10px; color: #fcd34d; background: rgba(245,158,11,.1); border: 1px solid rgba(245,158,11,.2); padding: 2px 7px; border-radius: 20px;">Rekaman Kuliah</span> <span style="font-size: 10px; color: #fcd34d; background: rgba(245,158,11,.1); border: 1px solid rgba(245,158,11,.2); padding: 2px 7px; border-radius: 20px;">Audio Interaktif</span></div>
+</div>
+<!-- Reading -->
+<div id="sc-reading" class="style-card">
+<div class="check-ring"> </div>
+<div class="style-icon si-reading"> </div>
+<h3>Reading</h3>
+<p>Belajar lewat modul teks, e-book, PPT, dan rangkuman materi tertulis yang terstruktur.</p>
+<div style="margin-top: .9rem; display: flex; flex-wrap: wrap; gap: 5px;"><span style="font-size: 10px; color: #6ee7b7; background: rgba(16,185,129,.1); border: 1px solid rgba(16,185,129,.2); padding: 2px 7px; border-radius: 20px;">Modul PDF</span> <span style="font-size: 10px; color: #6ee7b7; background: rgba(16,185,129,.1); border: 1px solid rgba(16,185,129,.2); padding: 2px 7px; border-radius: 20px;">E-book</span> <span style="font-size: 10px; color: #6ee7b7; background: rgba(16,185,129,.1); border: 1px solid rgba(16,185,129,.2); padding: 2px 7px; border-radius: 20px;">PPT</span></div>
+</div>
+</div>
+<div class="btn-row"><button id="btn-next-1" class="btn-primary" disabled="disabled"> <i class="ti ti-arrow-right"></i> Lanjut ke Pemilihan Grup </button></div>
+</div>
+<!-- ======== STEP 2: MASUK GRUP ======== -->
+<div id="view-2" class="section hidden">
+<div id="group-info-banner" class="info-banner"><i class="ti ti-users"></i> Kamu memilih gaya belajar <strong id="gaya-nama" style="color: #fff; margin: 0 3px;"></strong>. Klik grup yang sesuai untuk bergabung. Setelah bergabung, akses ke materi dan kuis akan terbuka otomatis.</div>
+<div class="group-grid">
+<div id="gc-visual" class="group-card">
+<div class="g-avatar ga-visual"> </div>
+<h4>Grup Visual</h4>
+<span class="g-count"><i class="ti ti-users" style="font-size: 11px;"></i> 32 anggota</span> <span id="gbadge-visual" class="g-badge gb-lock"><i class="ti ti-lock" style="font-size: 9px;"></i> Terkunci</span></div>
+<div id="gc-audio" class="group-card">
+<div class="g-avatar ga-audio"> </div>
+<h4>Grup Audio</h4>
+<span class="g-count"><i class="ti ti-users" style="font-size: 11px;"></i> 28 anggota</span> <span id="gbadge-audio" class="g-badge gb-lock"><i class="ti ti-lock" style="font-size: 9px;"></i> Terkunci</span></div>
+<div id="gc-reading" class="group-card">
+<div class="g-avatar ga-reading"> </div>
+<h4>Grup Reading</h4>
+<span class="g-count"><i class="ti ti-users" style="font-size: 11px;"></i> 41 anggota</span> <span id="gbadge-reading" class="g-badge gb-lock"><i class="ti ti-lock" style="font-size: 9px;"></i> Terkunci</span></div>
+</div>
+<div class="btn-row"><button class="btn-ghost"><i class="ti ti-arrow-left"></i> Kembali</button> <button id="btn-next-2" class="btn-primary" disabled="disabled"> <i class="ti ti-arrow-right"></i> Masuk &amp; Buka Materi </button></div>
+</div>
+<!-- ======== STEP 3: MATERI & KUIS ======== -->
+<div id="view-3" class="section hidden">
+<div id="alert-join" class="alert-success"><i class="ti ti-circle-check" style="font-size: 18px; flex-shrink: 0;"></i> Selamat datang di <strong id="grup-nama-text"></strong>! Materi dan kuis sesuai gaya belajarmu sudah terbuka.</div>
+<!-- Materi Aktif -->
+<div class="materi-section-label"><i class="ti ti-lock-open" style="font-size: 13px; color: #4ade80;"></i> <span id="label-aktif">Materi Aktif</span>
+<div class="sec-line"> </div>
+</div>
+<div id="materi-aktif-list"></div>
+<!-- Materi Terkunci -->
+<div class="materi-section-label" style="margin-top: 1.5rem;"><i class="ti ti-lock" style="font-size: 13px;"></i> Materi Terkunci (Gaya Lain)
+<div class="sec-line"> </div>
+</div>
+<div id="materi-locked-list"></div>
+<!-- Kuis -->
+<div id="quiz-area"></div>
+</div>
+</div>
+<!-- end .page -->
+<p>
+<script>
+var STATE = { gaya: null, grup: null };
+
+var MATERI = {
+  visual: [
+    { icon: 'ti-video',         label: 'Video: Topologi Jaringan Komputer',    dur: '18 mnt · Modul 1', type: 'ic-visual' },
+    { icon: 'ti-chart-dots',    label: 'Infografis: IP Address & Subnetting',   dur: '12 mnt · Modul 2', type: 'ic-visual' },
+    { icon: 'ti-brand-youtube', label: 'Animasi: Cara Kerja Routing & OSPF',    dur: '22 mnt · Modul 3', type: 'ic-visual' },
+    { icon: 'ti-eye',           label: 'Visual Zone: VLAN & Trunking',          dur: '15 mnt · Modul 3', type: 'ic-visual' },
+  ],
+  audio: [
+    { icon: 'ti-player-play',   label: 'Podcast: Konsep Jaringan Modern',       dur: '25 mnt · Modul 1', type: 'ic-audio' },
+    { icon: 'ti-microphone',    label: 'Rekaman Kuliah: IP Addressing',          dur: '32 mnt · Modul 2', type: 'ic-audio' },
+    { icon: 'ti-volume',        label: 'Audio Interaktif: Subnetting Q&A',       dur: '20 mnt · Modul 2', type: 'ic-audio' },
+    { icon: 'ti-headphones',    label: 'Podcast: Routing Protocols Deep Dive',   dur: '28 mnt · Modul 3', type: 'ic-audio' },
+  ],
+  reading: [
+    { icon: 'ti-file-text',     label: 'Modul PDF: Dasar-Dasar Jaringan',        dur: '45 mnt · Modul 1', type: 'ic-reading' },
+    { icon: 'ti-book',          label: 'E-book: Pengalamatan IPv4 & IPv6',        dur: '60 mnt · Modul 2', type: 'ic-reading' },
+    { icon: 'ti-presentation',  label: 'PPT Pembelajaran: Subnetting & CIDR',     dur: '30 mnt · Modul 2', type: 'ic-reading' },
+    { icon: 'ti-clipboard-list',label: 'Rangkuman: Routing & Switching',          dur: '25 mnt · Modul 3', type: 'ic-reading' },
+  ],
+};
+
+var LOCKED_MATERI = {
+  visual:  [
+    { icon: 'ti-lock', label: 'Audio Learning Zone', who: 'Hanya untuk Grup Audio', type: 'ic-lock' },
+    { icon: 'ti-lock', label: 'Reading Learning Zone', who: 'Hanya untuk Grup Reading', type: 'ic-lock' },
+  ],
+  audio:   [
+    { icon: 'ti-lock', label: 'Visual Learning Zone', who: 'Hanya untuk Grup Visual', type: 'ic-lock' },
+    { icon: 'ti-lock', label: 'Reading Learning Zone', who: 'Hanya untuk Grup Reading', type: 'ic-lock' },
+  ],
+  reading: [
+    { icon: 'ti-lock', label: 'Visual Learning Zone', who: 'Hanya untuk Grup Visual', type: 'ic-lock' },
+    { icon: 'ti-lock', label: 'Audio Learning Zone', who: 'Hanya untuk Grup Audio', type: 'ic-lock' },
+  ],
+};
+
+var QUIZ_INFO = {
+  visual:  { title: 'Kuis Visual — IP & Subnetting', desc: 'Kuis berbasis diagram dan gambar jaringan. Identifikasi subnet, topologi, dan rute secara visual. Butuh nilai ≥ 75 untuk lanjut ke modul berikutnya.', specs: ['20 soal', 'Bergambar', '45 menit', 'Min. 75'] },
+  audio:   { title: 'Kuis Audio — IP & Subnetting', desc: 'Kuis berbasis skenario audio. Dengarkan deskripsi jaringan dan jawab pertanyaan terkait subnetting dan routing. Butuh nilai ≥ 75.', specs: ['20 soal', 'Skenario Suara', '45 menit', 'Min. 75'] },
+  reading: { title: 'Kuis Reading — IP & Subnetting', desc: 'Kuis berbasis teks dan studi kasus tertulis. Analisis konfigurasi jaringan dari dokumen dan tentukan solusi yang tepat. Butuh nilai ≥ 75.', specs: ['20 soal', 'Teks & Kasus', '45 menit', 'Min. 75'] },
+};
+
+var LABEL_MAP = { visual: 'Visual', audio: 'Audio', reading: 'Reading' };
+var GRUP_MAP  = { visual: 'Grup Visual', audio: 'Grup Audio', reading: 'Grup Reading' };
+
+function pilihGaya(g) {
+  STATE.gaya = g;
+  ['visual','audio','reading'].forEach(function(x) {
+    var c = document.getElementById('sc-' + x);
+    c.classList.remove('sel-visual','sel-audio','sel-reading','locked','hover-visual','hover-audio','hover-reading');
+    if (x === g) {
+      c.classList.add('sel-' + g);
+    } else {
+      c.classList.add('locked');
+    }
+  });
+  document.getElementById('btn-next-1').disabled = false;
+}
+
+function hoverCard(el, g) {
+  if (!el.classList.contains('locked') && !el.classList.contains('sel-' + g)) {
+    el.classList.add('hover-' + g);
+  }
+}
+function unhoverCard(el) {
+  ['visual','audio','reading'].forEach(function(g) { el.classList.remove('hover-' + g); });
+}
+
+function goToStep2() {
+  if (!STATE.gaya) return;
+  hide('view-1'); show('view-2');
+  document.getElementById('gaya-nama').textContent = LABEL_MAP[STATE.gaya];
+  ['visual','audio','reading'].forEach(function(x) {
+    var gc = document.getElementById('gc-' + x);
+    gc.classList.remove('locked','joined-visual','joined-audio','joined-reading');
+    var badge = document.getElementById('gbadge-' + x);
+    badge.className = 'g-badge';
+    if (x !== STATE.gaya) {
+      gc.classList.add('locked');
+      badge.classList.add('gb-lock');
+      badge.innerHTML = '<i class="ti ti-lock" style="font-size:9px"></i> Terkunci';
+    } else {
+      badge.classList.add('gb-' + x);
+      badge.innerHTML = '<i class="ti ti-mouse" style="font-size:9px"></i> Klik untuk bergabung';
+    }
+  });
+  document.getElementById('btn-next-2').disabled = true;
+  STATE.grup = null;
+  setStep(2);
+}
+
+function joinGrup(g) {
+  if (g !== STATE.gaya) return;
+  STATE.grup = g;
+  var gc = document.getElementById('gc-' + g);
+  gc.classList.add('joined-' + g);
+  var badge = document.getElementById('gbadge-' + g);
+  badge.className = 'g-badge gb-join';
+  badge.innerHTML = '<i class="ti ti-circle-check" style="font-size:9px"></i> Bergabung';
+  document.getElementById('btn-next-2').disabled = false;
+}
+
+function goToStep3() {
+  if (!STATE.grup) return;
+  hide('view-2'); show('view-3');
+  document.getElementById('grup-nama-text').textContent = GRUP_MAP[STATE.gaya];
+  document.getElementById('label-aktif').textContent = 'Materi ' + LABEL_MAP[STATE.gaya] + ' — Aktif';
+
+  // render materi aktif
+  var aktifEl = document.getElementById('materi-aktif-list');
+  aktifEl.innerHTML = '';
+  MATERI[STATE.gaya].forEach(function(m) {
+    aktifEl.innerHTML +=
+      '<div class="materi-item clickable">' +
+        '<div class="mi-icon ' + m.type + '"><i class="ti ' + m.icon + '"></i></div>' +
+        '<div class="mi-info"><strong>' + m.label + '</strong><small>' + m.dur + '</small></div>' +
+        '<span class="mi-tag tag-open"><i class="ti ti-lock-open" style="font-size:10px"></i> Tersedia</span>' +
+      '</div>';
+  });
+
+  // render materi terkunci
+  var lockEl = document.getElementById('materi-locked-list');
+  lockEl.innerHTML = '';
+  LOCKED_MATERI[STATE.gaya].forEach(function(m) {
+    lockEl.innerHTML +=
+      '<div class="materi-item locked-item">' +
+        '<div class="mi-icon ic-lock"><i class="ti ti-lock"></i></div>' +
+        '<div class="mi-info"><strong>' + m.label + '</strong><small>' + m.who + '</small></div>' +
+        '<span class="mi-tag tag-lock"><i class="ti ti-lock" style="font-size:10px"></i> Terkunci</span>' +
+      '</div>';
+  });
+
+  // render kuis
+  var q = QUIZ_INFO[STATE.gaya];
+  var specs = q.specs.map(function(s) {
+    return '<span class="qspec"><i class="ti ti-info-circle"></i>' + s + '</span>';
+  }).join('');
+  document.getElementById('quiz-area').innerHTML =
+    '<div class="quiz-card">' +
+      '<div class="quiz-icon-wrap"><i class="ti ti-tournament"></i></div>' +
+      '<div>' +
+        '<h4>' + q.title + '</h4>' +
+        '<p>' + q.desc + '</p>' +
+        '<div class="quiz-specs">' + specs + '</div>' +
+        '<button class="btn-quiz"><i class="ti ti-player-play"></i> Mulai Kuis</button>' +
+      '</div>' +
+    '</div>';
+
+  document.getElementById('btn-reset').classList.remove('hidden');
+  setStep(3);
+}
+
+function goToStep1() {
+  hide('view-2'); show('view-1');
+  setStep(1);
+}
+
+function setStep(n) {
+  for (var i = 1; i <= 3; i++) {
+    var st = document.getElementById('st' + i);
+    st.className = 'step';
+    if (i < n) st.classList.add('done');
+    else if (i === n) st.classList.add('active');
+    if (i <= 2) {
+      var sl = document.getElementById('sl' + i);
+      sl.className = 'step-line' + (i < n ? ' done' : '');
+    }
+  }
+}
+
+function openModal() { document.getElementById('modal-reset').classList.add('open'); }
+function closeModal() { document.getElementById('modal-reset').classList.remove('open'); }
+function doReset() {
+  closeModal();
+  STATE = { gaya: null, grup: null };
+  ['visual','audio','reading'].forEach(function(x) {
+    var c = document.getElementById('sc-' + x);
+    c.className = 'style-card';
+  });
+  document.getElementById('btn-next-1').disabled = true;
+  document.getElementById('btn-reset').classList.add('hidden');
+  hide('view-2'); hide('view-3'); show('view-1');
+  setStep(1);
+}
+
+function show(id) { document.getElementById(id).classList.remove('hidden'); }
+function hide(id) { document.getElementById(id).classList.add('hidden'); }
+</script>
+</p></div>";}i:40;O:8:"stdClass":18:{s:2:"id";s:1:"3";s:2:"cm";s:2:"40";s:3:"mod";s:5:"label";s:7:"section";s:1:"1";s:13:"sectionnumber";s:1:"1";s:9:"sectionid";s:1:"9";s:6:"module";s:2:"12";s:5:"added";s:10:"1778938870";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:15:"showdescription";s:1:"1";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:56:"🎥 Visual Learner Belajar menggunakan video, diagra...";s:7:"content";s:867:"<div class="no-overflow"><div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 20px; font-family: sans-serif;">
+<div style="background: #EFF6FF; padding: 30px; border-radius: 22px; border: 2px solid #3B82F6; box-shadow: 0 8px 20px rgba(0,0,0,0.08);">
+<h2>🎥 Visual Learner</h2>
+<p>Belajar menggunakan video, diagram, dan animasi.</p>
+</div>
+<div style="background: #ECFDF5; padding: 30px; border-radius: 22px; border: 2px solid #10B981; box-shadow: 0 8px 20px rgba(0,0,0,0.08);">
+<h2>📚 Reading Learner</h2>
+<p>Belajar menggunakan teks, modul, dan rangkuman.</p>
+</div>
+<div style="background: #FFF7ED; padding: 30px; border-radius: 22px; border: 2px solid #F59E0B; box-shadow: 0 8px 20px rgba(0,0,0,0.08);">
+<h2>🎧 Audio Learner</h2>
+<p>Belajar menggunakan podcast dan penjelasan audio.</p>
+</div>
+</div></div>";}i:28;O:8:"stdClass":17:{s:2:"id";s:1:"2";s:2:"cm";s:2:"28";s:3:"mod";s:6:"choice";s:7:"section";s:1:"1";s:13:"sectionnumber";s:1:"1";s:9:"sectionid";s:1:"9";s:6:"module";s:1:"4";s:5:"added";s:10:"1778035364";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:10:"completion";s:1:"2";s:19:"completionpassgrade";s:1:"0";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:21:"Pilih gaya belajar mu";s:10:"customdata";a:1:{s:21:"customcompletionrules";a:1:{s:16:"completionsubmit";s:1:"1";}}}i:26;O:8:"stdClass":18:{s:2:"id";s:2:"10";s:2:"cm";s:2:"26";s:3:"mod";s:8:"resource";s:7:"section";s:1:"1";s:13:"sectionnumber";s:1:"1";s:9:"sectionid";s:1:"9";s:6:"module";s:2:"18";s:5:"added";s:10:"1778034536";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"icon";s:5:"f/pdf";s:4:"name";s:43:"Modul Perencanaan dan Pengalamatan Jaringan";s:10:"customdata";a:3:{s:10:"filtericon";b:1;s:14:"displayoptions";s:167:"a:3:{s:10:"printintro";i:1;s:8:"showtype";i:1;s:11:"filedetails";a:3:{s:4:"type";s:12:"PDF document";s:8:"mimetype";s:15:"application/pdf";s:9:"extension";s:3:"PDF";}}";s:7:"display";i:5;}}i:27;O:8:"stdClass":18:{s:2:"id";s:2:"11";s:2:"cm";s:2:"27";s:3:"mod";s:8:"resource";s:7:"section";s:1:"1";s:13:"sectionnumber";s:1:"1";s:9:"sectionid";s:1:"9";s:6:"module";s:2:"18";s:5:"added";s:10:"1778035238";s:7:"visible";s:1:"0";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"0";s:19:"completionpassgrade";s:1:"0";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"icon";s:5:"f/pdf";s:4:"name";s:7:"Reading";s:10:"customdata";a:3:{s:10:"filtericon";b:1;s:14:"displayoptions";s:167:"a:3:{s:10:"printintro";i:1;s:8:"showtype";i:1;s:11:"filedetails";a:3:{s:4:"type";s:12:"PDF document";s:8:"mimetype";s:15:"application/pdf";s:9:"extension";s:3:"PDF";}}";s:7:"display";i:5;}}i:29;O:8:"stdClass":17:{s:2:"id";s:1:"4";s:2:"cm";s:2:"29";s:3:"mod";s:3:"url";s:7:"section";s:1:"1";s:13:"sectionnumber";s:1:"1";s:9:"sectionid";s:1:"9";s:6:"module";s:2:"21";s:5:"added";s:10:"1778035600";s:7:"visible";s:1:"0";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"0";s:19:"completionpassgrade";s:1:"0";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:6:"Visual";s:10:"customdata";a:2:{s:7:"display";i:4;s:10:"filtericon";b:1;}}i:30;O:8:"stdClass":17:{s:2:"id";s:1:"5";s:2:"cm";s:2:"30";s:3:"mod";s:3:"url";s:7:"section";s:1:"1";s:13:"sectionnumber";s:1:"1";s:9:"sectionid";s:1:"9";s:6:"module";s:2:"21";s:5:"added";s:10:"1778035993";s:7:"visible";s:1:"0";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"0";s:19:"completionpassgrade";s:1:"0";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:9:"Audiotory";s:10:"customdata";a:2:{s:7:"display";i:4;s:10:"filtericon";b:1;}}i:31;O:8:"stdClass":16:{s:2:"id";s:1:"2";s:2:"cm";s:2:"31";s:3:"mod";s:4:"quiz";s:7:"section";s:1:"1";s:13:"sectionnumber";s:1:"1";s:9:"sectionid";s:1:"9";s:6:"module";s:2:"17";s:5:"added";s:10:"1778038244";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:40:"QUIZ Perencanaan & Pengalamatan Jaringan";}i:45;O:8:"stdClass":18:{s:2:"id";s:1:"8";s:2:"cm";s:2:"45";s:3:"mod";s:5:"label";s:7:"section";s:1:"2";s:13:"sectionnumber";s:1:"2";s:9:"sectionid";s:2:"14";s:6:"module";s:2:"12";s:5:"added";s:10:"1778939389";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:15:"showdescription";s:1:"1";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:56:"👥 Your Learning Group Setelah memilih gaya belajar...";s:7:"content";s:3781:"<div class="no-overflow"><div style="font-family: Poppins,sans-serif; margin-top: 30px;">
+<h1 style="font-size: 40px; margin-bottom: 10px; color: #1e293b;">👥 Your Learning Group</h1>
+<p style="font-size: 18px; color: #64748b; margin-bottom: 35px; line-height: 1.8;">Setelah memilih gaya belajar, kamu akan otomatis masuk ke learning group sesuai pilihanmu. Materi yang terbuka akan disesuaikan dengan gaya belajar tersebut.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap: 25px;"><!-- VISUAL -->
+<div style="background: linear-gradient(180deg,#EFF6FF,#DBEAFE); padding: 35px; border-radius: 30px; border: 2px solid #3B82F6; box-shadow: 0 15px 35px rgba(59,130,246,0.15); position: relative; overflow: hidden;">
+<div style="position: absolute; top: -30px; right: -30px; width: 120px; height: 120px; background: rgba(255,255,255,0.25); border-radius: 50%;"> </div>
+<div style="position: relative; z-index: 2;">
+<div style="font-size: 60px; margin-bottom: 18px;">🎥</div>
+<h2 style="font-size: 30px; color: #1e3a8a; margin-bottom: 15px;">VISUAL GROUP</h2>
+<p style="font-size: 17px; line-height: 1.8; color: #334155;">Kamu akan mengakses:</p>
+<ul style="line-height: 2; font-size: 16px; color: #334155; padding-left: 20px;">
+<li>🎬 Video Pembelajaran</li>
+<li>🖼️ Infografis</li>
+<li>📊 Diagram Visual</li>
+<li>✨ Animasi Konsep</li>
+</ul>
+<div style="margin-top: 25px; background: #3B82F6; color: white; padding: 16px; border-radius: 18px; text-align: center; font-weight: bold;">✅ Access by Visual Group</div>
+</div>
+</div>
+<!-- READING -->
+<div style="background: linear-gradient(180deg,#ECFDF5,#D1FAE5); padding: 35px; border-radius: 30px; border: 2px solid #10B981; box-shadow: 0 15px 35px rgba(16,185,129,0.15); position: relative; overflow: hidden;">
+<div style="position: absolute; top: -30px; right: -30px; width: 120px; height: 120px; background: rgba(255,255,255,0.25); border-radius: 50%;"> </div>
+<div style="position: relative; z-index: 2;">
+<div style="font-size: 60px; margin-bottom: 18px;">📚</div>
+<h2 style="font-size: 30px; color: #065f46; margin-bottom: 15px;">READING GROUP</h2>
+<p style="font-size: 17px; line-height: 1.8; color: #334155;">Kamu akan mengakses:</p>
+<ul style="line-height: 2; font-size: 16px; color: #334155; padding-left: 20px;">
+<li>📄 Modul Pembelajaran</li>
+<li>📝 Ringkasan Materi</li>
+<li>📖 Artikel Edukasi</li>
+<li>✅ Catatan Penting</li>
+</ul>
+<div style="margin-top: 25px; background: #10B981; color: white; padding: 16px; border-radius: 18px; text-align: center; font-weight: bold;">✅ Access by Reading Group</div>
+</div>
+</div>
+<!-- AUDIO -->
+<div style="background: linear-gradient(180deg,#FFF7ED,#FED7AA); padding: 35px; border-radius: 30px; border: 2px solid #F59E0B; box-shadow: 0 15px 35px rgba(245,158,11,0.15); position: relative; overflow: hidden;">
+<div style="position: absolute; top: -30px; right: -30px; width: 120px; height: 120px; background: rgba(255,255,255,0.25); border-radius: 50%;"> </div>
+<div style="position: relative; z-index: 2;">
+<div style="font-size: 60px; margin-bottom: 18px;">🎧</div>
+<h2 style="font-size: 30px; color: #92400e; margin-bottom: 15px;">AUDIO GROUP</h2>
+<p style="font-size: 17px; line-height: 1.8; color: #334155;">Kamu akan mengakses:</p>
+<ul style="line-height: 2; font-size: 16px; color: #334155; padding-left: 20px;">
+<li>🎙️ Podcast Materi</li>
+<li>🔊 Voice Explanation</li>
+<li>🎧 Audio Summary</li>
+<li>✨ Listening Session</li>
+</ul>
+<div style="margin-top: 25px; background: #F59E0B; color: white; padding: 16px; border-radius: 18px; text-align: center; font-weight: bold;">✅ Access by Audio Group</div>
+</div>
+</div>
+</div>
+</div></div>";}i:34;O:8:"stdClass":16:{s:2:"id";s:1:"1";s:2:"cm";s:2:"34";s:3:"mod";s:11:"choicegroup";s:7:"section";s:1:"2";s:13:"sectionnumber";s:1:"2";s:9:"sectionid";s:2:"14";s:6:"module";s:2:"24";s:5:"added";s:10:"1778603974";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:9:"groupmode";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:18:"Group Gaya Belajar";}i:41;O:8:"stdClass":18:{s:2:"id";s:1:"4";s:2:"cm";s:2:"41";s:3:"mod";s:5:"label";s:7:"section";s:1:"3";s:13:"sectionnumber";s:1:"3";s:9:"sectionid";s:2:"11";s:6:"module";s:2:"12";s:5:"added";s:10:"1778938946";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:15:"showdescription";s:1:"1";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:64:"🎥 Visual Learning Zone 🎬 Video Pembelajaran 🖼️ Inf...";s:7:"content";s:464:"<div class="no-overflow"><div style="background: white; padding: 30px; border-radius: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border-left: 8px solid #3B82F6; font-family: sans-serif;">
+<h1 style="color: #3b82f6;">🎥 Visual Learning Zone</h1>
+<ul style="line-height: 2; font-size: 18px;">
+<li>🎬 Video Pembelajaran</li>
+<li>🖼️ Infografis Interaktif</li>
+<li>📊 Diagram &amp; Visualisasi</li>
+<li>✨ Animasi Konsep</li>
+</ul>
+</div></div>";}i:35;O:8:"stdClass":18:{s:2:"id";s:1:"1";s:2:"cm";s:2:"35";s:3:"mod";s:5:"label";s:7:"section";s:1:"3";s:13:"sectionnumber";s:1:"3";s:9:"sectionid";s:2:"11";s:6:"module";s:2:"12";s:5:"added";s:10:"1778840973";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:15:"showdescription";s:1:"1";s:12:"availability";s:96:"{"op":"&","c":[{"type":"group","id":2},{"type":"completion","cm":28,"e":1}],"showc":[true,true]}";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:18:"Video Pembelajaran";s:7:"content";s:384:"<div class="no-overflow"><p><iframe title="YouTube video player" src="https://www.youtube.com/embed/Xbsi8nbEyZA?si=uy4tX9cR1Fxr4Jd-" width="560" height="315" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></p></div>";}i:42;O:8:"stdClass":18:{s:2:"id";s:1:"5";s:2:"cm";s:2:"42";s:3:"mod";s:5:"label";s:7:"section";s:1:"4";s:13:"sectionnumber";s:1:"4";s:9:"sectionid";s:2:"12";s:6:"module";s:2:"12";s:5:"added";s:10:"1778939019";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:15:"showdescription";s:1:"1";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:62:"📚 Reading Learning Zone 📄 Modul Pembelajaran 📝 PPT...";s:7:"content";s:458:"<div class="no-overflow"><div style="background: white; padding: 30px; border-radius: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border-left: 8px solid #10B981; font-family: sans-serif;">
+<h1 style="color: #10b981;">📚 Reading Learning Zone</h1>
+<ul style="line-height: 2; font-size: 18px;">
+<li>📄 Modul Pembelajaran</li>
+<li>📝 PPT Pembelajaran</li>
+<li>📖 Artikel &amp; Studi Kasus</li>
+<li>✅ Catatan Penting</li>
+</ul>
+</div></div>";}i:36;O:8:"stdClass":18:{s:2:"id";s:2:"14";s:2:"cm";s:2:"36";s:3:"mod";s:8:"resource";s:7:"section";s:1:"4";s:13:"sectionnumber";s:1:"4";s:9:"sectionid";s:2:"12";s:6:"module";s:2:"18";s:5:"added";s:10:"1778841358";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:12:"availability";s:96:"{"op":"&","c":[{"type":"completion","cm":28,"e":1},{"type":"group","id":3}],"showc":[true,true]}";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"icon";s:5:"f/pdf";s:4:"name";s:16:"PPT Pembelajaran";s:10:"customdata";a:3:{s:10:"filtericon";b:1;s:14:"displayoptions";s:167:"a:3:{s:10:"printintro";i:1;s:8:"showtype";i:1;s:11:"filedetails";a:3:{s:4:"type";s:12:"PDF document";s:8:"mimetype";s:15:"application/pdf";s:9:"extension";s:3:"PDF";}}";s:7:"display";s:1:"1";}}i:43;O:8:"stdClass":18:{s:2:"id";s:1:"6";s:2:"cm";s:2:"43";s:3:"mod";s:5:"label";s:7:"section";s:1:"5";s:13:"sectionnumber";s:1:"5";s:9:"sectionid";s:2:"16";s:6:"module";s:2:"12";s:5:"added";s:10:"1778939062";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:15:"showdescription";s:1:"1";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:64:"🎧 Audio Learning Zone 🎙️ Podcast Materi 🔊 Penjelas...";s:7:"content";s:446:"<div class="no-overflow"><div style="background: white; padding: 30px; border-radius: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border-left: 8px solid #F59E0B; font-family: sans-serif;">
+<h1 style="color: #f59e0b;">🎧 Audio Learning Zone</h1>
+<ul style="line-height: 2; font-size: 18px;">
+<li>🎙️ Podcast Materi</li>
+<li>🔊 Penjelasan Audio</li>
+<li>🎧 Audio Summary</li>
+<li>✨ Listening Practice</li>
+</ul>
+</div></div>";}i:37;O:8:"stdClass":18:{s:2:"id";s:2:"15";s:2:"cm";s:2:"37";s:3:"mod";s:8:"resource";s:7:"section";s:1:"5";s:13:"sectionnumber";s:1:"5";s:9:"sectionid";s:2:"16";s:6:"module";s:2:"18";s:5:"added";s:10:"1778841894";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:12:"availability";s:96:"{"op":"&","c":[{"type":"completion","cm":28,"e":1},{"type":"group","id":1}],"showc":[true,true]}";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"icon";s:7:"f/audio";s:4:"name";s:27:"Pembelajaran Berbasis Audio";s:10:"customdata";a:3:{s:10:"filtericon";b:1;s:14:"displayoptions";s:164:"a:3:{s:10:"printintro";i:1;s:8:"showtype";i:1;s:11:"filedetails";a:3:{s:4:"type";s:16:"Audio file (MP3)";s:8:"mimetype";s:9:"audio/mp3";s:9:"extension";s:3:"MP3";}}";s:7:"display";s:1:"1";}}i:44;O:8:"stdClass":18:{s:2:"id";s:1:"7";s:2:"cm";s:2:"44";s:3:"mod";s:5:"label";s:7:"section";s:1:"6";s:13:"sectionnumber";s:1:"6";s:9:"sectionid";s:2:"17";s:6:"module";s:2:"12";s:5:"added";s:10:"1778939141";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:15:"showdescription";s:1:"1";s:18:"deletioninprogress";s:1:"1";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:56:"🧠 EBL Challenge Kerjakan soal terlebih dahulu, lal...";s:7:"content";s:605:"<div class="no-overflow"><div style="background: linear-gradient(135deg,#1E293B,#334155); padding: 35px; border-radius: 24px; color: white; font-family: sans-serif; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+<h1>🧠 EBL Challenge</h1>
+<p style="font-size: 18px; line-height: 1.8; opacity: 0.95;">Kerjakan soal terlebih dahulu, lalu pelajari pembahasan untuk memahami konsep secara lebih mendalam.</p>
+<div style="margin-top: 20px; background: white; color: #1e293b; padding: 18px; border-radius: 18px; display: inline-block; font-weight: bold;">✅ Pembahasan muncul setelah submit</div>
+</div></div>";}i:38;O:8:"stdClass":18:{s:2:"id";s:1:"3";s:2:"cm";s:2:"38";s:3:"mod";s:4:"quiz";s:7:"section";s:1:"6";s:13:"sectionnumber";s:1:"6";s:9:"sectionid";s:2:"17";s:6:"module";s:2:"17";s:5:"added";s:10:"1778842602";s:7:"visible";s:1:"1";s:19:"visibleoncoursepage";i:1;s:10:"visibleold";s:1:"1";s:9:"groupmode";s:1:"1";s:19:"completionpassgrade";s:1:"0";s:12:"availability";s:67:"{"op":"&","c":[{"type":"completion","cm":-1,"e":1}],"showc":[true]}";s:15:"downloadcontent";s:1:"1";s:4:"lang";s:0:"";s:4:"name";s:42:"Quiz Perencanaan dan Pengalamatan Jaringan";s:10:"customdata";a:1:{s:9:"timeclose";s:10:"1779382740";}}}s:12:"sectioncache";a:7:{i:8;O:8:"stdClass":6:{s:2:"id";s:1:"8";s:7:"section";s:1:"0";s:4:"name";s:12:"👋 Welcome";s:12:"availability";N;s:9:"component";N;s:6:"itemid";N;}i:9;O:8:"stdClass":6:{s:2:"id";s:1:"9";s:7:"section";s:1:"1";s:4:"name";s:21:"Pilih Gaya Belajar mu";s:12:"availability";N;s:9:"component";N;s:6:"itemid";N;}i:14;O:8:"stdClass":6:{s:2:"id";s:2:"14";s:7:"section";s:1:"2";s:4:"name";s:12:"Gaya Belajar";s:12:"availability";N;s:9:"component";N;s:6:"itemid";N;}i:11;O:8:"stdClass":6:{s:2:"id";s:2:"11";s:7:"section";s:1:"3";s:4:"name";s:6:"Visual";s:12:"availability";s:96:"{"op":"&","c":[{"type":"group","id":2},{"type":"completion","cm":28,"e":1}],"showc":[true,true]}";s:9:"component";N;s:6:"itemid";N;}i:12;O:8:"stdClass":6:{s:2:"id";s:2:"12";s:7:"section";s:1:"4";s:4:"name";s:7:"Reading";s:12:"availability";s:96:"{"op":"&","c":[{"type":"group","id":3},{"type":"completion","cm":28,"e":1}],"showc":[true,true]}";s:9:"component";N;s:6:"itemid";N;}i:16;O:8:"stdClass":6:{s:2:"id";s:2:"16";s:7:"section";s:1:"5";s:4:"name";s:5:"Audio";s:12:"availability";s:96:"{"op":"&","c":[{"type":"completion","cm":28,"e":1},{"type":"group","id":1}],"showc":[true,true]}";s:9:"component";N;s:6:"itemid";N;}i:17;O:8:"stdClass":6:{s:2:"id";s:2:"17";s:7:"section";s:1:"6";s:4:"name";s:4:"Quiz";s:12:"availability";s:67:"{"op":"&","c":[{"type":"completion","cm":28,"e":1}],"showc":[true]}";s:9:"component";N;s:6:"itemid";N;}}s:9:"shortname";s:9:"FLM - EBL";s:8:"fullname";s:37:"Perencanaan dan Pengalamatan Jaringan";s:6:"format";s:6:"topics";s:16:"enablecompletion";s:1:"1";s:9:"groupmode";s:1:"1";s:14:"groupmodeforce";s:1:"0";s:8:"cacherev";s:10:"1779099427";}s:7:"version";i:1779099427;}
